@@ -76,6 +76,7 @@ function musicManifestPlugin() {
 }
 
 export default defineConfig({
+  base: '/Hday/',
   assetsInclude: ['**/couple', 'couple', '**/sad/*', 'sad/*'],
   plugins: [react(), musicManifestPlugin()],
   server: {

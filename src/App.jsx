@@ -12,6 +12,7 @@ import ErrorBoundary from './components/ErrorBoundary';
 import { BIRTHDAY_CONFIG, parseISTTarget } from './config';
 import { isMobileOrTabletDevice } from './utils/deviceDetector';
 import { audioController } from './utils/audioController';
+import { withBase } from './utils/paths';
 
 /**
  * Main Application Orchestrator
@@ -352,27 +353,27 @@ export default function App() {
         return null;
       case 'fireworks':
         return {
-          src: BIRTHDAY_CONFIG.cover?.backgroundImage || BIRTHDAY_CONFIG.images?.fireworksRooftopBg || '/cover.png',
+          src: withBase(BIRTHDAY_CONFIG.cover?.backgroundImage || BIRTHDAY_CONFIG.images?.fireworksRooftopBg || '/cover.png'),
           alt: 'Romantic rooftop balcony overlooking twilight sky',
         };
       case 'main':
         return {
-          src: BIRTHDAY_CONFIG.images?.mainBirthdayBg || BIRTHDAY_CONFIG.images?.desktopBackground || '/background.png',
+          src: withBase(BIRTHDAY_CONFIG.images?.mainBirthdayBg || BIRTHDAY_CONFIG.images?.desktopBackground || '/background.png'),
           alt: 'Sunset terrace background',
         };
       case 'sad-memories':
         return {
-          src: BIRTHDAY_CONFIG.sadGallery?.background || '/sad.png',
+          src: withBase(BIRTHDAY_CONFIG.sadGallery?.background || '/sad.png'),
           alt: 'Sad memories moonlit background',
         };
       case 'happy-gallery':
         return {
-          src: BIRTHDAY_CONFIG.happyGallery?.background || '/happy-gallery.png',
+          src: withBase(BIRTHDAY_CONFIG.happyGallery?.background || '/happy-gallery.png'),
           alt: 'Happy gallery sunset background',
         };
       case 'qna':
         return {
-          src: BIRTHDAY_CONFIG.qna?.background || BIRTHDAY_CONFIG.qna?.image || BIRTHDAY_CONFIG.images?.qnaBackground || '/QNA-image.png',
+          src: withBase(BIRTHDAY_CONFIG.qna?.background || BIRTHDAY_CONFIG.qna?.image || BIRTHDAY_CONFIG.images?.qnaBackground || '/QNA-image.png'),
           alt: 'Q&A scenic nature background',
         };
       default:

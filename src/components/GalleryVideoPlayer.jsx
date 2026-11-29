@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { Play, Pause, Volume2, Volume1, VolumeX, Maximize } from 'lucide-react';
 import { audioController } from '../utils/audioController';
+import { withBase } from '../utils/paths';
 
 /**
  * Format seconds to M:SS
@@ -183,7 +184,7 @@ export default function GalleryVideoPlayer({
       >
         <video
           ref={videoRef}
-          src={src}
+          src={withBase(src)}
           className="gallery-video-element"
           playsInline
           controls={false}

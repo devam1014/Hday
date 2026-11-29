@@ -5,6 +5,7 @@ import ImageMemoriesModal from './ImageMemoriesModal';
 import VideoMemoriesModal from './VideoMemoriesModal';
 import SeeThisView from './SeeThisView';
 import { audioController } from '../utils/audioController';
+import { withBase } from '../utils/paths';
 
 /**
  * QnASection Component
@@ -87,8 +88,8 @@ export default function QnASection({
   }, [finalMessage.paragraphs, finalMessage.message]);
 
   // Configured media for Final Message
-  const firstCardMedia = finalMessage.imageCardMedia || finalMessage.image || '/last-msg/1.mp4';
-  const secondCardMedia = finalMessage.videoCardMedia || finalMessage.video || '/last-msg/2.mp4';
+  const firstCardMedia = withBase(finalMessage.imageCardMedia || finalMessage.image || '/last-msg/1.mp4');
+  const secondCardMedia = withBase(finalMessage.videoCardMedia || finalMessage.video || '/last-msg/2.mp4');
   const isFirstCardVideo = /\.(mp4|webm|mov)(\?.*)?$/i.test(firstCardMedia);
   const firstCardVideoRef = useRef(null);
 
@@ -137,7 +138,7 @@ export default function QnASection({
   const messageScrollRef = useRef(null);
 
   const currentQuestion = questions[questionIndex] || questions[0];
-  const bgImage = qnaConfig.background || qnaConfig.image || '/QNA-image.png';
+  const bgImage = withBase(qnaConfig.background || qnaConfig.image || '/QNA-image.png');
 
   // Start Q&A background music when Q&A section mounts
   useEffect(() => {

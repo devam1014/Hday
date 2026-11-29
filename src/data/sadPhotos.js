@@ -10,6 +10,7 @@
  */
 
 import { BIRTHDAY_CONFIG } from '../config';
+import { withBase } from '../utils/paths';
 
 // Vite build-time automatic discovery for public/sad and sad
 const sadMediaModules = import.meta.glob(
@@ -71,7 +72,7 @@ export function getSadPhotos() {
         filename,
         number,
         type,
-        src: resolvedUrl || `/sad/${filename}`
+        src: withBase(resolvedUrl || `/sad/${filename}`)
       });
     }
   }

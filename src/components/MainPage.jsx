@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { BIRTHDAY_CONFIG, getSectionVideoSrc } from '../config';
+import { withBase } from '../utils/paths';
 import VideoMemoriesModal from './VideoMemoriesModal';
 import ImageMemoriesModal from './ImageMemoriesModal';
 import SectionIndicator from './SectionIndicator';
@@ -99,8 +100,8 @@ export default function MainPage({
           paragraphs: getSectionParagraphs(s),
           closing: s.closing || '',
           sender: s.sender || '',
-          imageSrc: s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`,
-          videoSrc: s.videoSrc || s.video || getSectionVideoSrc(secId),
+          imageSrc: withBase(s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`),
+          videoSrc: withBase(s.videoSrc || s.video || getSectionVideoSrc(secId)),
           linkLabel: s.buttonLabel || s.linkLabel || s.buttonText || defaultWatchButton?.label || "Clip for You",
           linkAction: s.buttonAction || s.linkAction || "video",
         };
@@ -118,8 +119,8 @@ export default function MainPage({
             paragraphs: getSectionParagraphs(s),
             closing: s.closing || '',
             sender: s.sender || '',
-            imageSrc: s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`,
-            videoSrc: s.videoSrc || s.video || getSectionVideoSrc(secId),
+            imageSrc: withBase(s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`),
+            videoSrc: withBase(s.videoSrc || s.video || getSectionVideoSrc(secId)),
             linkLabel: s.buttonLabel || s.linkLabel || s.buttonText || defaultWatchButton?.label || "Clip for You",
             linkAction: s.buttonAction || s.linkAction || "video",
           };
@@ -134,8 +135,8 @@ export default function MainPage({
             paragraphs: [],
             closing: '',
             sender: '',
-            imageSrc: `/images-for-main-page/${secId}.jpg`,
-            videoSrc: getSectionVideoSrc(secId),
+            imageSrc: withBase(`/images-for-main-page/${secId}.jpg`),
+            videoSrc: withBase(getSectionVideoSrc(secId)),
             linkLabel: "Clip for You",
             linkAction: "video",
           };
@@ -148,8 +149,8 @@ export default function MainPage({
         paragraphs: getSectionParagraphs(defaultMessageCard),
         closing: defaultMessageCard?.closing || "",
         sender: defaultMessageCard?.sender || "",
-        imageSrc: `/images-for-main-page/${i + 1}.jpg`,
-        videoSrc: getSectionVideoSrc(i + 1),
+        imageSrc: withBase(`/images-for-main-page/${i + 1}.jpg`),
+        videoSrc: withBase(getSectionVideoSrc(i + 1)),
         linkLabel: defaultWatchButton?.label || "Clip for You",
         linkAction: "video",
       }));
@@ -166,7 +167,7 @@ export default function MainPage({
 
   const currentSection = sections[displayedSectionIndex] || sections[0];
   const displayTitle = currentSection.title || configTitle || hero?.title || "";
-  const secretImgSrc = currentSection.imageSrc || defaultScratchCard?.imageSrc || backgroundImage;
+  const secretImgSrc = withBase(currentSection.imageSrc || defaultScratchCard?.imageSrc || backgroundImage);
   const rawLinkLabel = currentSection.linkLabel || defaultWatchButton?.label || "Clip for You";
   const cleanButtonText = rawLinkLabel.replace(/[\s↗»>]+$/, '') || "Clip for You";
 

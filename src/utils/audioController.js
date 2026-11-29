@@ -5,6 +5,7 @@ import {
   getPlaylistForTheme
 } from '../data/musicPlaylist.js';
 import { BIRTHDAY_CONFIG } from '../config.js';
+import { withBase } from './paths.js';
 
 /**
  * Coordinated Multi-Section Audio Controller
@@ -794,7 +795,7 @@ export class AudioController {
 
     this.enforceOwnership('fireworks');
 
-    const audioSrc = BIRTHDAY_CONFIG?.fireworksAudio || '/audio/welcome.mp3';
+    const audioSrc = withBase(BIRTHDAY_CONFIG?.fireworksAudio || '/audio/welcome.mp3');
 
     if (!this.welcomeAudio && typeof Audio !== 'undefined') {
       this.welcomeAudio = new Audio();

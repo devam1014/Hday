@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Eye } from 'lucide-react';
+import { withBase } from '../utils/paths';
 
 /**
  * SeeThisView Component
@@ -67,7 +68,7 @@ export default function SeeThisView({
           title="Click anywhere or press Esc to exit"
         >
           <img
-            src={backgroundImage}
+            src={withBase(backgroundImage)}
             alt={alt}
             className="see-this-view-fullscreen-img"
           />

@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { X, ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
 import { audioController } from '../utils/audioController';
 import VideoMemoriesModal from './VideoMemoriesModal';
+import { withBase } from '../utils/paths';
 
 /**
  * Helper to determine if a media item is a video by type or file extension
@@ -50,7 +51,7 @@ export default function GalleryMediaModal({
   theme = 'sad',
 }) {
   // Extract source and media type
-  const effectiveSrc = media?.src || src || '';
+  const effectiveSrc = withBase(media?.src || src || '');
   const effectiveType = media?.type || mediaType || '';
   const isVideo = isVideoMedia(effectiveSrc, effectiveType);
   const effectiveAlt = media?.alt || alt || 'Gallery memory';

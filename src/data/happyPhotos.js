@@ -10,6 +10,7 @@
  */
 
 import { BIRTHDAY_CONFIG } from '../config';
+import { withBase } from '../utils/paths';
 
 // Vite build-time automatic discovery for public/happy and happy
 const happyMediaModules = import.meta.glob(
@@ -70,7 +71,7 @@ export function getHappyPhotos() {
         filename,
         number,
         type,
-        src: resolvedUrl || `/happy/${filename}`
+        src: withBase(resolvedUrl || `/happy/${filename}`)
       });
     }
   }

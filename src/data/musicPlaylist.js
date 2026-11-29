@@ -13,6 +13,7 @@
 import musicManifest from '../config/music-manifest.json' with { type: 'json' };
 import playlistOrder from '../config/playlist-order.json' with { type: 'json' };
 import { BIRTHDAY_CONFIG } from '../config.js';
+import { withBase } from '../utils/paths.js';
 
 // Fallback Vite discovery for all folders
 const mainAudioModules = typeof import.meta.glob === 'function' ? import.meta.glob(
@@ -153,7 +154,7 @@ function buildPlaylist({
       if (!discoveredMap.has(key)) {
         discoveredMap.set(key, {
           rawFilename: cleanFilename,
-          publicUrl: `/${folderName}/${encodeURI(cleanFilename)}`
+          publicUrl: withBase(`/${folderName}/${encodeURI(cleanFilename)}`)
         });
       }
     }
@@ -168,7 +169,7 @@ function buildPlaylist({
     if (!discoveredMap.has(key)) {
       discoveredMap.set(key, {
         rawFilename: cleanFilename,
-        publicUrl: `/${folderName}/${encodeURI(cleanFilename)}`
+        publicUrl: withBase(`/${folderName}/${encodeURI(cleanFilename)}`)
       });
     }
   }

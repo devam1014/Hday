@@ -6,6 +6,7 @@ import sadFrame from '../../sad-frame.png?v=2';
 import sadImg from '../../sad-img.png';
 import { getSadPhotos } from '../data/sadPhotos';
 import { BIRTHDAY_CONFIG } from '../config';
+import { withBase } from '../utils/paths';
 import SadAtmosphere from './SadAtmosphere';
 import SadLightning from './SadLightning';
 import GalleryMusicPlayer from './GalleryMusicPlayer';
@@ -81,7 +82,7 @@ export default function SadMemoriesGallery({
     photos.forEach((p) => {
       if (p.src && p.type !== 'video') {
         const img = new Image();
-        img.src = p.src;
+        img.src = withBase(p.src);
       }
     });
   }, [photos]);
@@ -175,7 +176,7 @@ export default function SadMemoriesGallery({
       {/* Full-Page Moonlit Terrace Background (sad.png) */}
       <div className="sad-gallery-background-wrapper" aria-hidden="true">
         <img
-          src={BIRTHDAY_CONFIG.sadGallery?.background || sadBg}
+          src={withBase(BIRTHDAY_CONFIG.sadGallery?.background || sadBg)}
           alt="Sad memories moonlit background"
           className="sad-gallery-background-img"
         />
@@ -229,7 +230,7 @@ export default function SadMemoriesGallery({
               {/* Cover Image Layer: Positioned inside opening BEHIND decorative frame */}
               <div className="sad-cover-container">
                 <img
-                  src={BIRTHDAY_CONFIG.sadGallery?.albumCover || sadCover}
+                  src={withBase(BIRTHDAY_CONFIG.sadGallery?.albumCover || sadCover)}
                   alt="Sad Memories Album Cover"
                   className="sad-cover-img"
                   loading="eager"
@@ -251,7 +252,7 @@ export default function SadMemoriesGallery({
               <div className="sad-glass-photo-wrapper">
                 {currentPhoto?.type === 'video' && currentPhoto?.src ? (
                   <GalleryVideoPlayer
-                    src={currentPhoto.src}
+                    src={withBase(currentPhoto.src)}
                     alt={currentPhoto.alt || `Memory ${photoIndex + 1}`}
                     theme="sad"
                     isFading={photoFading}
@@ -259,7 +260,7 @@ export default function SadMemoriesGallery({
                   />
                 ) : currentPhoto?.src && !imageErrors[currentPhoto.id] ? (
                   <img
-                    src={currentPhoto.src}
+                    src={withBase(currentPhoto.src)}
                     alt={currentPhoto.alt || `Memory ${photoIndex + 1}`}
                     className={`sad-glass-photo-img ${photoFading ? 'is-fading' : ''}`}
                     onError={() => handleImageError(currentPhoto.id)}

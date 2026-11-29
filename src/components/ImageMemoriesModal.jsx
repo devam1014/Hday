@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { X, ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import { withBase } from '../utils/paths';
 
 /**
  * ImageMemoriesModal Component
@@ -227,7 +228,7 @@ export default function ImageMemoriesModal({
           {!hasError && imageSrc ? (
             <img
               ref={imageRef}
-              src={imageSrc}
+              src={withBase(imageSrc)}
               alt=""
               draggable={false}
               className="image-viewer-img"

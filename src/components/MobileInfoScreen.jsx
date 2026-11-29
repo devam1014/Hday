@@ -1,5 +1,6 @@
 import React from 'react';
 import { Headphones, Maximize, Volume2, Monitor, Clock } from 'lucide-react';
+import { withBase } from '../utils/paths';
 
 /**
  * MobileInfoScreen Component
@@ -39,7 +40,7 @@ export default function MobileInfoScreen() {
   return (
     <div className="mobile-info-screen-container" role="dialog" aria-modal="true" aria-label="Device Compatibility Notice">
       {/* Background with mountain nature cover.png preserving aspect ratio */}
-      <div className="mobile-info-bg" style={{ backgroundImage: "url('/mobile-cover/mobile-cover.png')" }} />
+      <div className="mobile-info-bg" style={{ backgroundImage: `url("${withBase('/mobile-cover/mobile-cover.png')}")` }} />
       <div className="mobile-info-overlay" />
 
       {/* Main Content Modal Card */}

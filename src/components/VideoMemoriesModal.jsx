@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { audioController } from '../utils/audioController';
+import { withBase } from '../utils/paths';
 import {
   X,
   Play,
@@ -441,7 +442,7 @@ export default function VideoMemoriesModal({
           <video
             ref={videoRef}
             key={videoSrc}
-            src={videoSrc}
+            src={withBase(videoSrc)}
             playsInline
             preload="metadata"
             className={`video-player-media ${hasError ? 'is-hidden' : ''}`}

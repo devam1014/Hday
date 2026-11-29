@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, Sparkles } from 'luci
 import { HAPPY_ASSETS, happyAlbumCover } from '../data/happyGalleryData';
 import { getHappyPhotos } from '../data/happyPhotos';
 import { BIRTHDAY_CONFIG } from '../config';
+import { withBase } from '../utils/paths';
 import GalleryMusicPlayer from './GalleryMusicPlayer';
 import GalleryVideoPlayer from './GalleryVideoPlayer';
 import GalleryMediaModal from './GalleryMediaModal';
@@ -152,7 +153,7 @@ export default function HappyMemoriesGallery({
     photos.forEach((p) => {
       if (p.src && p.type !== 'video') {
         const img = new Image();
-        img.src = p.src;
+        img.src = withBase(p.src);
       }
     });
   }, [photos]);
@@ -244,7 +245,7 @@ export default function HappyMemoriesGallery({
       {/* Full-Page Sunset/Twilight Background (happy-gallery) */}
       <div className="happy-gallery-background-wrapper" aria-hidden="true">
         <img
-          src={BIRTHDAY_CONFIG.happyGallery?.background || HAPPY_ASSETS.background}
+          src={withBase(BIRTHDAY_CONFIG.happyGallery?.background || HAPPY_ASSETS.background)}
           alt="Happy gallery sunset background"
           className="happy-gallery-background-img"
         />
@@ -362,7 +363,7 @@ export default function HappyMemoriesGallery({
                 <div className="happy-photo-presentation-box">
                   {currentPhoto?.type === 'video' && currentPhoto?.src ? (
                     <GalleryVideoPlayer
-                      src={currentPhoto.src}
+                      src={withBase(currentPhoto.src)}
                       alt={currentPhoto.alt || `Memory ${photoIndex + 1}`}
                       theme="happy"
                       isFading={photoFading}
@@ -371,7 +372,7 @@ export default function HappyMemoriesGallery({
                     />
                   ) : currentPhoto?.src && !imageErrors[currentPhoto.id] ? (
                     <img
-                      src={currentPhoto.src}
+                      src={withBase(currentPhoto.src)}
                       alt={currentPhoto.alt || `Memory ${photoIndex + 1}`}
                       className={`happy-photo-element ${photoFading ? 'is-fading' : ''}`}
                       onError={() => handleImageError(currentPhoto.id)}
