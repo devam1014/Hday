@@ -30,6 +30,32 @@ import { audioController } from '../utils/audioController';
  * 7. "See This View": Fullscreen background-only mode with Escape / click-to-exit.
  * 8. Silent background music: Zero player controls rendered; plays continuously from public/QNA-music/.
  */
+// Helper to render personal message content preserving original formatting, line breaks, blank lines, and inline markup
+const renderMessageContent = (content) => {
+  if (content == null) return null;
+  if (typeof content !== 'string') return content;
+  if (!content.trim()) return '\u00A0';
+
+  const hasHtml = /<[a-z][\s\S]*>/i.test(content);
+  const hasMarkdown = /(\*\*|__|\*|_|~~)/.test(content);
+
+  if (hasHtml || hasMarkdown) {
+    let formatted = content;
+    if (hasMarkdown) {
+      formatted = formatted
+        .replace(/\*\*\*(.*?)\*\*\*/g, '<strong><em>$1</em></strong>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/__(.*?)__/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/_(.*?)_/g, '<em>$1</em>')
+        .replace(/~~(.*?)~~/g, '<del>$1</del>');
+    }
+    return <span dangerouslySetInnerHTML={{ __html: formatted }} />;
+  }
+
+  return content;
+};
+
 export default function QnASection({
   onBackToHappyGallery,
   onPreviousPage,
@@ -43,6 +69,22 @@ export default function QnASection({
   const qnaConfig = BIRTHDAY_CONFIG.qna || {};
   const questions = useMemo(() => (qnaConfig.questions || []).slice(0, 10), [qnaConfig.questions]);
   const finalMessage = qnaConfig.finalMessage || {};
+
+  // Safely extract final message paragraphs preserving arrays, template literals, and single strings
+  const finalParagraphs = useMemo(() => {
+    const raw = (Array.isArray(finalMessage.paragraphs) && finalMessage.paragraphs.length > 0)
+      ? finalMessage.paragraphs
+      : (Array.isArray(finalMessage.message) && finalMessage.message.length > 0)
+        ? finalMessage.message
+        : (typeof finalMessage.paragraphs === 'string' && finalMessage.paragraphs)
+          ? [finalMessage.paragraphs]
+          : (typeof finalMessage.message === 'string' && finalMessage.message)
+            ? [finalMessage.message]
+            : (finalMessage.paragraphs || finalMessage.message || []);
+    if (Array.isArray(raw)) return raw.flat();
+    if (typeof raw === 'string') return [raw];
+    return [];
+  }, [finalMessage.paragraphs, finalMessage.message]);
 
   // Configured media for Final Message
   const firstCardMedia = finalMessage.imageCardMedia || finalMessage.image || '/last-msg/1.mp4';
@@ -412,19 +454,19 @@ export default function QnASection({
                   role="region"
                   aria-label="Scrollable final birthday message"
                 >
-                  {(finalMessage.paragraphs || []).map((p, idx) => (
-                    <p key={idx} className="qna-final-paragraph">
-                      {p}
+                  {finalParagraphs.map((p, idx) => (
+                    <p key={idx} className="qna-final-paragraph whitespace-pre-wrap">
+                      {renderMessageContent(p)}
                     </p>
                   ))}
 
                   {(finalMessage.closing || finalMessage.signature) && (
                     <div className="qna-final-signoff">
                       {finalMessage.closing && (
-                        <div className="qna-final-closing">{finalMessage.closing}</div>
+                        <div className="qna-final-closing whitespace-pre-wrap">{finalMessage.closing}</div>
                       )}
                       {finalMessage.signature && (
-                        <div className="qna-final-signature">{finalMessage.signature}</div>
+                        <div className="qna-final-signature whitespace-pre-wrap">{finalMessage.signature}</div>
                       )}
                     </div>
                   )}
@@ -477,7 +519,7 @@ export default function QnASection({
                   )}
                 </div>
                 <div className="qna-final-media-badge">
-                  <span>{isFirstCardVideo ? 'Click to view full video' : 'Click to view full photo'}</span>
+                  <span>{isFirstCardVideo ? 'aahi su jove che tara lidhe j radu chu🥺🥺' : 'Click to view full photo'}</span>
                 </div>
               </div>
 

@@ -25,6 +25,32 @@ import { ArrowRight } from 'lucide-react';
  * 5. Horizontal Frosted-Glass Music Player ("Dedicated to You").
  * 6. Smooth vertical transitions between sections.
  */
+// Helper to render personal message content preserving original formatting, line breaks, blank lines, and inline markup
+const renderMessageContent = (content) => {
+  if (content == null) return null;
+  if (typeof content !== 'string') return content;
+  if (!content.trim()) return '\u00A0';
+
+  const hasHtml = /<[a-z][\s\S]*>/i.test(content);
+  const hasMarkdown = /(\*\*|__|\*|_|~~)/.test(content);
+
+  if (hasHtml || hasMarkdown) {
+    let formatted = content;
+    if (hasMarkdown) {
+      formatted = formatted
+        .replace(/\*\*\*(.*?)\*\*\*/g, '<strong><em>$1</em></strong>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/__(.*?)__/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/_(.*?)_/g, '<em>$1</em>')
+        .replace(/~~(.*?)~~/g, '<del>$1</del>');
+    }
+    return <span dangerouslySetInnerHTML={{ __html: formatted }} />;
+  }
+
+  return content;
+};
+
 export default function MainPage({
   onReplay,
   onOpenMemories,
@@ -43,6 +69,23 @@ export default function MainPage({
     sections: configuredSections,
   } = mainBirthdayConfig;
 
+  // Safely extract paragraphs preserving arrays, template literals, and single strings
+  const getSectionParagraphs = (s) => {
+    if (!s) return [];
+    const raw = (Array.isArray(s.paragraphs) && s.paragraphs.length > 0)
+      ? s.paragraphs
+      : (Array.isArray(s.message) && s.message.length > 0)
+        ? s.message
+        : (typeof s.paragraphs === 'string' && s.paragraphs)
+          ? [s.paragraphs]
+          : (typeof s.message === 'string' && s.message)
+            ? [s.message]
+            : (s.paragraphs || s.message || []);
+    if (Array.isArray(raw)) return raw.flat();
+    if (typeof raw === 'string') return [raw];
+    return [];
+  };
+
   // Ensure exactly 13 sections are present with their dedicated image and video sources
   const sections = (configuredSections && configuredSections.length >= 13)
     ? configuredSections.slice(0, 13).map((s, i) => {
@@ -53,7 +96,7 @@ export default function MainPage({
           title: s.title || `Section ${secId}`,
           subtitle: s.subtitle || '',
           salutation: s.salutation || '',
-          paragraphs: s.paragraphs || s.message || [],
+          paragraphs: getSectionParagraphs(s),
           closing: s.closing || '',
           sender: s.sender || '',
           imageSrc: s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`,
@@ -72,7 +115,7 @@ export default function MainPage({
             title: s.title || `Section ${secId}`,
             subtitle: s.subtitle || '',
             salutation: s.salutation || '',
-            paragraphs: s.paragraphs || s.message || [],
+            paragraphs: getSectionParagraphs(s),
             closing: s.closing || '',
             sender: s.sender || '',
             imageSrc: s.imageSrc || s.image || `/images-for-main-page/${secId}.jpg`,
@@ -102,7 +145,7 @@ export default function MainPage({
         id: i + 1,
         title: i === 0 ? (configTitle || hero?.title || "") : `Chapter ${i + 1}`,
         salutation: defaultMessageCard?.salutation || "",
-        paragraphs: defaultMessageCard?.paragraphs || [],
+        paragraphs: getSectionParagraphs(defaultMessageCard),
         closing: defaultMessageCard?.closing || "",
         sender: defaultMessageCard?.sender || "",
         imageSrc: `/images-for-main-page/${i + 1}.jpg`,
@@ -546,18 +589,18 @@ export default function MainPage({
               )}
 
               {currentSection.paragraphs?.map((paragraph, index) => (
-                <p key={index} className="minimal-paragraph">
-                  {paragraph}
+                <p key={index} className="minimal-paragraph whitespace-pre-wrap">
+                  {renderMessageContent(paragraph)}
                 </p>
               ))}
 
               {(currentSection.closing || currentSection.sender) && (
                 <div className="minimal-signoff">
                   {currentSection.closing && (
-                    <div className="minimal-closing">{currentSection.closing}</div>
+                    <div className="minimal-closing whitespace-pre-wrap">{currentSection.closing}</div>
                   )}
                   {currentSection.sender && (
-                    <div className="minimal-sender">{currentSection.sender}</div>
+                    <div className="minimal-sender whitespace-pre-wrap">{currentSection.sender}</div>
                   )}
                 </div>
               )}

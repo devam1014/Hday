@@ -1072,6 +1072,10 @@ button:focus-visible {
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
 }
 
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+
 /* Body Paragraphs */
 .minimal-paragraph {
   font-family: var(--font-serif-card), serif;
@@ -1081,6 +1085,8 @@ button:focus-visible {
   font-weight: 400;
   letter-spacing: 0.01em;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  white-space: pre-wrap;
+  min-height: 1.2em;
 }
 
 /* Sign-off & Sender */
@@ -1097,6 +1103,7 @@ button:focus-visible {
   font-style: italic;
   color: #E6D2B4;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  white-space: pre-wrap;
 }
 
 .minimal-sender {
@@ -1105,6 +1112,7 @@ button:focus-visible {
   font-weight: 600;
   color: #FFF4E0;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  white-space: pre-wrap;
 }
 
 /* ================= RIGHT COLUMN ================= */
@@ -7410,11 +7418,18 @@ button:focus-visible {
 }
 
 .qna-final-paragraph {
-  font-family: var(--font-serif-card);
+  font-family: var(--font-serif-card), serif;
   font-size: 1.18rem;
   line-height: 1.7;
   color: #fffdf5;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  white-space: pre-wrap;
+  min-height: 1.2em;
+}
+
+/* Shared message class without forced font styling */
+.message-serif-italic {
+  /* Retained for backward compatibility without forced font styling */
 }
 
 .qna-final-signoff {
@@ -7431,6 +7446,7 @@ button:focus-visible {
   font-size: 1.1rem;
   font-style: italic;
   color: #f7e6cc;
+  white-space: pre-wrap;
 }
 
 .qna-final-signature {
@@ -7438,6 +7454,7 @@ button:focus-visible {
   font-size: 1.15rem;
   color: #fffaf0;
   font-weight: 600;
+  white-space: pre-wrap;
 }
 
 /* Right Column: Media Cards (~35%) */

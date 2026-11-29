@@ -274,11 +274,21 @@ export const BIRTHDAY_CONFIG = {
         id: 1,
         title: "Happiest Birthday, Miioo!",
         salutation: "Dearest Miioo,",
-        paragraphs: [
-          "[Your personal birthday message for Section 1 will appear here. Edit src/config.js to replace with your words.Your personal birthday message for Section 1 will appear here. Edit src/config.js to replace with your words.Your personal birthday message for Section 1 will appear here. Edit src/config.js to replace with your words.Your personal birthday message for Section 1 will appear here. Edit src/config.js to replace with your words.]"
+        paragraphs: [`start kariye pela please buds peri le  and full screen mode ma open kar(f11 or fn + f11) and volumn laptop mathi bandh na karti if songs na game to and song ma dhyan na rakhti lakhyu che aema focus rakh j start karu have okkkkk..........
+and this is little long tane khaso aevo time jovse vanchva so hamna time na hoy k calls chale k paper che to nai vanch half half nai maja aave badhu related che to aaakhu ek jode vanch j please and j lakhyu che a apda 2 vache nu j che so koi na hoy tyare vanch j km k m thodu j che m bav che
+
+Happy Birthday to The girl who is not my girlfriend but more important for me, the girl I have loved most[secret - more than my gf. she doesn't know that i love her that much keep this between us aene khbr na padvi joiye]
+I thought k 12 vage call karu but family frnds badha na aavta hase atle rehva didhu k kale madine kais atle na karyo
+pn its your birthday yrrr
+YK apde banne nana chia ghar ma atle mummy papa bhai didi dada baa badha born thaya tyar thi sathe hoy atle aemno birthday atlo khas hoy pn they are always togather but a special friend or girl friend or any bond j bahar ni duniya ma madyo hoy a bond atlo real hoy k family jevo feel that aemno birthday k aemno koi pn khas divas mne bav j khas lage che just like yours.
+Mara pase kai khas nathi tane aapva mate but still just want to let you know what you mean to me what your this special day mean to me atle aa sasti site banavi che.
+Tane thatu hase ne k aa navro vare vare site banave che pn just to tell you tara mate jetli banavi badhi jate manually banavi che and i am comfortable badhu j boli saku chu but yk me my mind, thoughts atle jyare face to face vaat kariye tyare mara magaj ma 10000... thoughts chalta hoy che to tane su su kav pela su kav kya thi chalu karu atle chelle kai bolatu j nathi but aavi rite shanti thi lakhi ne kai saku chu atle.....
+and if tu ungh ma na hov to j vanch j k pachi tara badha msg call pati gaya hoy to j vanch j dhyan thi baki na vanchti.
+I know me 24 hr nu timer hatu atle thodi curiosity hase but free hov to j vanch j ik exam chale che but thodo time kadhi le and please jo tara call nai patya to muki de half half nai maja aave atle badhu ek jode vanch j
+`   
         ],
-        closing: "With love and fondest wishes,",
-        sender: "Forever & Always ❤️",
+        closing: "",
+        sender: "",
         linkLabel: "Clip for You ↗",
         linkAction: "video",
         videoSrc: getSectionVideoSrc(1),
@@ -286,9 +296,27 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 2,
-        title: "Section 2",
+        title: "apology",
         salutation: "Dearest Miioo,",
-        paragraphs: ["bjgy"],
+        paragraphs: [`First of all i want to say sorry for all the mistake i have done for all time when i have hurted you atli badhi bhulo kari che gani nai sakati but su karu yrr have thai gayi sorry na nanu please maaf kari deje..
+gusso karyo che uncha avaje bolyo chu radi chu mara lidhe fucking such a bad friend but still trying to be better.
+just want to say sorry for fucking everything i have done, for times i couldn't help you,for times i couldn't protect you,for not able be the person you wanted me to be
+i am sorryy for being worst friend in your life really sorryy
+
+sorry for being rude !
+soorry for way i behave !!
+soorrry for misunderstanding !!!
+soorrryy for hurting you so many time !!!!
+sooorrrryy for causing touble dar 4 divas a !!!!!
+sooorrrrryy for breaking you peace and distrubing yr life !!!!!!
+
+soooorrrryyy for everything i have done ik i have done nothing good in your life,i haven't made you feek better in fect made you feel bad, worst
+you are not my girlfreind but i am so attached k i feel fucking bad when you are sad and most of su most of har time hamna thi to hu j hov chu reason taru sad gusse hovanu so sorrry for this all things i am trying not to do all this but thai jaay che aena jate j
+kyare intention nato hurt karvano gusse karva no kharab feel karavano trust me never
+i was trying to do everything i can to make you happy life good but i couldn't sorry i did excatly opposite
+
+I AM REALLY SORRYY
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -298,9 +326,43 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 3,
-        title: "Section 3",
+        title: "jealousy",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`ahhann this topic generally you dont get but Navratri time a te kayu ne me yakuta ne cheeks sathe ramto ne aena sathe pic ma pout karyu and you got little not much but atleast little i fucking loved that man.
+sun yrr a bas m j naturally out of knowing thai gayu tu but there are thousands things i only do with you only  you i dont like to be touchy with anyone i hate yrr loko bav ganda hoy su su touch karyu hoy  mane chid mache but aavu hu tara case ma mane feel nai thatu hu pag dabavi aapu shoes hath ma pakdu(i even hate to touch my own shoes)i will never ever do this for anyone means anyone aavu ganu badhu che yrr so relax have dhyan rakhis aavu nai thay betuu pakka promise.
+but i loved this was first time you got jealous kelto khush thayo to yrrr nai kai sakto
+
+bhai mane tara thi sikayat che me ketli vaar puchu k hu bija koi thi close thav k tara thi dur thav to taru reaction su hoy te mane m nai kayu k hu tane roku you never take fight for me that makes me sad and disappointed
+i belive k jya true bond hoy tya jealousy hoy j you fight to them for them
+i belived so many things but all belifes are broken...
+
+but there is same thing on other side mane lagyu tu tu khali mara sathe call par vaat karta suve che but...
+mara call kape che nai uthavti....
+pela koi divas msg karya vagar nati suti....have kais sui jati ti naa ik it was very rare but now its often...
+mara sathe badhu share karti ti badhu means badhu and hamna nu tane lage che 24 hr mangu chu pela to aavu natu bolti ti but kn....
+mane lagyu khali mane tara hath thi khavdavti ti pn khush ne pn....
+bav badhu che j tu pela mara sathe karti ti j khush sathe karva lagi che khair chhodo....
+cuts my call for someone else....
+
+
+i really wanted to use betu bachhu mino mioo small baby mane atlo pyar aavi rayo to but tane yaad che kyare bolayo to mara koi nickname?? tu have kais debu kon bole che ok ans last time kyare boli to(But kn have may be pyr nai aavto hoy hu pyaru nai lagto hov chhodo jabar jasti thodi karay aama ato have jene j feel karvu hoy a j kare (aa sachi ma kav chu masti ma taunt nai marto))
+
+
+fights with me for complaining bhai mane tara action thi khotu lagyu to kone kv kai nathi koi mara pase tane j kais ne aene jealousy samji le ha kok time hoy but have tu m bole k tara sathe vaat share karva ma comfortable nai su kav su bolu hu
+
+chhod mane kai nai kevu aa topic pr pachi tu kais vare vare aa topic lave che pachi tu mane kai share nai karti
+hmna thi ik tu mane nai karti share have m na keti aevu kai nathi che aevu ja chats call logs joi le jaa joo pachi vadhare j nai karu huuhh...bolvu j nai kai
+
+haaa shaadi time a 1 pic nai moklyo 1 nai and i am fucking sure that te aene moklya hase sachu boll haa nee??bol bol 🤨🤨 haa ik ans I feld bad man bav kharab lagyu 😔😔
+
+but i am really not liking this that tu jevi mara sathe chu aevi bija koi sathe ravv to
+ik selfies lagis but i dont want that anyone know you like i do never ever ever
+
+
+yess i hate when you get close to someone else khush hoy k koi pn hoy nai gamtu to nai gamtu baki tane j karvu hoy a kar hu kai nai kav 😤😤(have vicharis khush kya thi aayo haa tu bav thav chu j badhu mara sathe karti ti a aena sathe pn karu chu)
+
+kn ik how to let go...next please
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -310,9 +372,21 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 4,
-        title: "Section 4",
+        title: "special feeling",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`mane thoda time pela jyare tu shadi ma busy hati tyare realize thayu k i am still that old devam same as that old one yk hu koni vaat karu chu
+its just k hu tara sathe j change thayo chu cause you are special to me
+idk how to tell or make you feel special but i hope you know that you are very veryyyyyyyy special to me and i am only comfortable with you only YOU samjuuu
+nana bacha jevi harkato mood kharab hovu to sav thi pela tara baju jevu hu kai kharab thay sau thi pela tari yaad aave mane
+you are not girlfriend but reall yrr savar uthu tyare sui thi pela tari j vichar aave ne suta pn last though tu j hovv...ik tu kais kevi vaato kare yrr mane nai gamut aa badhu saru pn mane kevu che keva de mane
+ik k mane tara jevu koi nai samjtu ne nai samje koi pn nai made tara jevu(ha tu man ma bakwas karis aevu na hoy kok nu kok pakku madse but tu dar vakhate sachi na hov let me remind you hu dar vakhate sacho hov chu okayy)
+gani vaar thought aave k jyare tu nai hov tyare su karis km k tu AADAT bani  gayi chu nai rehvatu tara vagar and ik a divas aavse ik but su karu accept karva j ready nathi and ek vastu confirm che k hu aatlo open fari kyare koi sathe nai thavano its 100000% pakki baaat hai
+bhai aa lakhyu have maru magaj gandu thai gayu che time jovse have thodo
+
+i still love to be alone i dont like to speak bolvu j nai gamtu aeklu rehvu is my comfort but still in that space i only want you koi pn mtlb koi pn nai jovtu mane bas bav badhi time man thay k bas eklo rav besi rav shanti thi but still a lonely space ma I CRAVE FOR YOU ONLY YOU NANNUU
+mane biju koi hoy to na game and in opposite tu hoy to khush thav saru lage mane
+
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -322,9 +396,33 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 5,
-        title: "Section 5",
+        title: "DAILY THINGS I WANTED TO TELL....",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`this very boring for you  may be this section have a vaato j mane aa banavu tyar this bday sudhi roj kevi hati...
+4th nov == j manas pela vaat karya vagar sutu natu good night kaya vagar and if hu suta msg na karu to gusse thai ne bolti a aaje amj suva lagi (may be tara mate nrml hase but na hovu joiye taramate pn)
+
+5th nov = same thing sui gayu vc karvo to jovi ti but i said good night as always.....
+
+6th nov = kya din tha bhai 37 msgs me apdo divas pati gayo a 37 ma pn 3 msg tara "bhai bhai bhai" hata good mornig good night okay by hy hi hatu || 16th nov lagyu 37 was lowest but aena this gayela  divaso aaya
+bro m na keti chat na kari to su thai gayu if aavu sochyu hmna to hu su j kav kai nai chhod
+
+11th nov = 11 11 what a day kale and aaje thodi nrml vaat thai baki to bav khrb rite vaato karta  hata  khrb nai but sari pn nai i really miss yrr i want to see you hug you ik you dont want to now you dont miss me anymore ik that very well there is something you will se later on 		   this topic
+	   yk kale hetvi ni atli khbr yaad aavi ne bhai su j kav ik hetvi nu kai leva deva nai but lakhta though aavo lakhi didhu
+
+16th nov = aaje madya and you acted like its all normal bro ik have kais ketli vaar puchu su thayu su thayu  moonira chup besu ne to darpit ne vrusti pn puche but somethings are understood not made understood
+and yes mane kai nai thayu moonira i am okay just want peace ✌️✌️ and ............... nothing 	that's it for today
+and haa best friend thi vadhare means not gf bf but kai smjavu nai tane but for me you are 	more rest is up to you
+
+19th nov = call karyo tu boli "tne j karvu hoy a kari devanu expect nai karvanu" something like this what is this  achanak su thayu
+
+20th nov = bhai aaje to aevu aevu sambhdu ne hetvi ni vaato this pn aavu to hurt natu thatu yrrrr
+	   tne ti yaad hoy nai but "mari ichha mari gayi vaat karvani hamesha mate"
+	   me gussa ma bolyo su frnship end tu boli  "tari marji" fuck benchod
+
+	  moonira i thought k tu mara chup thava nu samjis na k a vastu laine mara sathe aavu behave karis reason i dont feel like talking to you dont ask reason jate soch have hu nai kav kai pn this is last time anything i am saying yes tu kayu ne aaje k tu kai vaat nai karto to manas aavi ne kmnu share kare same vastu tara mate che
+and haa khali madya madya tyarnu behaviour na jovanu hoy chat call madta na hoiye ne tyare pn frndship hoy j che khotu tyare pn lage tara behaviour thi aakha diwali vacation ma 1 divas sarkhi vaat kari na atle mane aahi aavi ne tara sathe vaat nati karvi same mane share karvu tu diwali ma su su me su karyu tari vaato thi mane hurt thayu biju bav badhu but aakhu vacation te sarkhi vaat na kari to hu pn "comfortable" nato vaat kehva to chup rehto to ok and tu boli bija koina chup thava thi farak nai pade tara thi pade  tu important chu mane important jaray feel nai thatu ok sambhdi le and ha i still want to know everything about you even its about you and mhd
+i want to know eveything about you cause i care so please dont force me k bandh kari dav aevu behave nai kar and nai kevu to che ne taro jena sathe vaat kari saku to hu chup chu ne rehva de ja vaat karva che ne to kar aena sathe  one more thing bav khbr thai aaje moonira seriously k now "i have lowered my expectations...........i dont expect anything nothing means nothing sorry" chest ma pain thai rayu bhai anyways chhod now there is nothing left to discuss
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -334,21 +432,31 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 6,
-        title: "Section 6",
+        title: "old things",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
-        closing: "",
-        sender: "",
-        linkLabel: "Clip for You ↗",
-        linkAction: "video",
-        videoSrc: getSectionVideoSrc(6),
-        imageSrc: "/images-for-main-page/6.jpg",
-      },
-      {
-        id: 7,
-        title: "Section 7",
-        salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`moonira dont take this in undhi rite but apda vachhe bav badhu change thai gayu che...
+bond same che(che ne ??🙄🙄) badhu aevu ne aevu j che tu jetli jaruri che and hu tara mate jetlo jaruri hato atle j chu (chu ne??🙄🙄)but i can strongly fucking feel this k change che bav badhu badlai gayu che
+
+Yaad che last video call kyare karyo to???
+Normal call par apde kyare vaat kari ti??tu kav chu k aakho divas sathe hov to rate km pn pela to aakho divas rehta still karti ti tu have su thai gayu bhai not asking 24 hrs but  sav aavu
+te last time mane kyare kayu k chal apde banne bahar jaiye(apde banne j)??
+
+now you dont come with that excitement to talk to me(may be aevu nathi but mane feel thayu a kav chu)...
+
+bro pela tane kaya vagar sui jato k time a reply na aapto to tu bolti mane kya che bhai tu but have na tane mara vise kai janvu che na tu keva mangu chu and m bolti j nai aavu kasu nathi aavu j che and hve mane pn kai keva ni ichha nai thati
+
+apda vachhe ek vastu bav complete ne daily chaltu good morning and good night shaadi time a samju but 30 nov this aaje 5 nov thai ek good night nai hase didi hase yakuta sathe vaat kari mummy daddy hase but mane m to nai j keti k suta aatla divas phone joya vagar sui gayi and aavu kav chu to juthhu bolu chu k ignore karu chu whatever your choice but that breaks me little by little but dw its all okay and you are free to do sache feel thay che k aatlo time koi natu to tu mara sathe bav sari rai and have koi aavi gayu to time ma change thavo joiye aaa behavior ma km ?? a pn aatlo badho seriously?? but i have realized its not you its me my fault vadhare expect karu kadach me sorry
+aahhhhh....feeling bad yrrr but kn chhod
+
+ik apde time sathe change thaisu nava loko aavse time nai aapay bav badhu change thase but i am not liking this really not i hate this moonira
+
+sachhii ma i read our old chats to feel that close we used to be(reel ma thi laayo) but true che
+to see that miioo i read
+to see how that my bestieeee used to be i read
+to find that nanu bachhu i read
+to see how maru bachhu mara sathe rehtu
+
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -356,11 +464,70 @@ export const BIRTHDAY_CONFIG = {
         videoSrc: getSectionVideoSrc(7),
         imageSrc: "/images-for-main-page/7.jpg",
       },
+      
+      {
+        id: 7,
+        title: "I REALLY MISS YRR",
+        salutation: "Dearest Miioo,",
+        paragraphs: [`I miss that talks we used to do
+solaris shaan ma javu
+late calls and calls par taru cutelyy ungh ma badhu bolvu  I do miss that
+our break ups j dar 2 divas a thata hata 😂😂
+I miss j time apde spend karta hata yk apde means bass apde
+jagdo kari ne sort karta solaris k shaan jata and aavta tane yaad ni hoy clicking pics in rickshaw
+I miss us mane vandho nai  badha apdi sathe hoy pn badha sathe rehva lagya ne khush darpit vrushti yakute aemna apde banne khovai gaya (ik tu nai samje aa vaat but soch badha sathe rehva lagya pachi apde banne gayab thai gaya chiye yaad kar apda banne no koi moment nai aave rehva de)
+
+i miss when you call and say loudly babbyyyyyyyy...i miss that so much
+
+i miss that promises i remember hu apde chat pr koi sweet pyari pyari vaat kariye ne hu pakku m bolu to tu promise kau and pinky finger no pic moklu i miss that
+i miss to spank you butt😁😁
+
+dont think i am asking bf things but just missing things that were used to be between us
+i miss old us really
+
+ALREADY MISSING YOU IN FUTURE SMALL BABYY(feel bad jyare aa thought aave)
+
+MIIOO I AM GOING TO MISS YOU FOREVER YRRR`],
+        closing: "",
+        sender: "",
+        linkLabel: "Clip for You ↗",
+        linkAction: "video",
+        videoSrc: getSectionVideoSrc(7),
+        imageSrc: "/images-for-main-page/7.jpg"
+      },
       {
         id: 8,
-        title: "Section 8",
+        title: "I WANT TO KNOW THAT...(this can be little weird or awkward)",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`look some questions are so silly like mane lakhta thatu hatu lakhu k nai but mane yaad aayu k this is moonira the my moonira jeni sathe kai pn kari saku boli saku kai saku without any sharam so puchi rayo chu
+i want honest ans not fake ans k pachi mane saru lage aevu kai nai badhu sacchu jove mane samjuuu
+
+still i am your comforts person ??
+you feel safe ??
+you trust me with anything or feel safest to share anything??
+do i make you feel good when you  are not okay or feeling low??
+still enjoy spending time with me ??
+
+how do i treat you ??
+why you dont expect anything from me ??te j kayu tu nai karti or do you?? then tell me what ??
+yaad nai mane me upar kayu k nai jya jealousy and expectation nai a sacho true comfort bond nai hu aevu manu chu
+aevi vaat j tu mane keva mangti ti but nai kayi??
+kyare mane koi vaat keta 2nd thought aavyo che??
+whats that one thing i do that you  like the most??
+whats favorite name someone gave you ?? is it me by any chance??
+upar puchyu m kaya moments sathi happiest hata apda??
+whats special about me???
+whats that one thing that you miss j me bandh kari didhu karvanu??
+arent you not attached anymore ?? km mane lage che tane koi interest j nai sachi me nptle nu resutl keva call karyo to te kayu saru chl call km karo pachi driving test na divas a phone bhuli gayo to reply na aapyo pela to tu gusse thai jati and pela chhod koi pn manas thay ne thavu j joiye and if nai thatu to....(samji javanu)...... and te mane m pn na puchu k su thayu pass fail like doesn't matter chhod aa badhu
+
+aevi kai vaat che j mane j khbr che??
+
+whats your favorite memory of us??
+
+i really wanted to know tu mumbai jai ne su su karyu kaya gayi sex karyu?? bav badhu but leave it its your personal thing now i wont ask
+
+ik bav faltu ne vahiyat quesions che but have puchya aagad chaloo.....
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -370,9 +537,31 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 9,
-        title: "Section 9",
+        title: "I FELT",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`idk you know or not but i have really loved cared felt you more and more there is not compariosion but yes more than hetvi
+she cared & loved me but i haven't felt what you made me
+you cared so much loved made me feel much much much better
+I AM VERY GREAT FULL MOONIRA
+i feel very deeply thats why small changes in your behaviour make me affected su karu have nature che change thodi kari saku
+
+i still hate k tu koi sathe jav its not that mane aevi feelings che k hu m icchu k tane koi made nai but thing is that i am so attached k its very obvious k tu koi sathe attach thais to mara thi detach thais i dont want that man yrr this is only thing i hope samjis undhu nai lav
+
+i wanted to add a whole section for this topic but thought k its your bday to add nai karu but yrr mane tane kehvu che bav nai short ma patai dais
+
+so its about your behaviour you say su change thayu hu kai list lai ne nathi besyo j time feel thay a time a kav to tu bolu vare vare aa topic lave so this is last time and upar upar thi bav deep nai
+dhyan thi vanch j aa
+basically look at our coversations ummmm...lets go on just chats
+you have sent me just 2 reels in whole november its not about just reels.....iykyk(hve m na keti te kya mokli hu to aa site ma nakhva save karto to but tu..........🥺🥺🥺🥺)
+whatsapp when your are excited to talk your number of ? increase after que...
+number of letter increase when you text or answer when you talk, like it was used to be...
+stickers emojis comes out without force and conversation just starts by itself we dont need to initiate by force.....
+aaj kal just one word k one line ma vaat thay che, and ek time hato bye kaya pachi vaato chalu j reti......(hve m na bolti aevu hmesha na chle ik just kv chu what i feel)
+bro tu kav chu chat ma evo time aave samju tne nai gamtu call pr vaat karvu mane pn natu gamtu...
+and tu kav chu kaam hoy to msg call kar hu kaam mate kyare nai karto and if so kaam mate j vaat karvani to kyare nai thay mara taraf thi km k hu kaam mate kyare nai karu....
+and so many things come by it self but chhod
+i hope you are mature enough to understand this thing and close enough to feel what i felt....
+bro next section is waiting go dont think about all this gooooo`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -382,9 +571,17 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 10,
-        title: "Section 10",
+        title: "JUST REMEMBER",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`ik everyone tries to be and act strong like koi ne km potani vaato thi heran karva km share karvu ik tu aevi j chu never share when you are sad even radi hati to natu kayu te kayu tu kli manas ne bav problem share karo kntli jaay but ek vaar soch hu tara thi kantalis???reallly??yk ans right and yk what i want that you tell me evrything badhu means badhu yrr best friend kav chu tara pr man ni vaato mane na kv to mara hovano meaning su  ha ha ik have n kais "hu to j hoy a kai j dav chu"  konkoda juthii 1 no ni
+its me you can come to me when you are tired and when world isn't nice to you whem you want to cry come to me when everything feel heavy come to meee
+I wish aevu na thay but jyare lage koi nathi koi nai samajtu i hope hu yaad aavu
+And tu aavi na saku 1 call karde hu pochi jais udto aavis tara mate
+yrr its me devam you can be yourself yaad rakh j
+
+Ik kai farak nai pade but kevu hatu may be changes aave
+
+just remember HINATA you will always have me 😊😊😊`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -394,9 +591,28 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 11,
-        title: "Section 11",
+        title: "happiest moments",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`bro this topic yrr
+
+Mane sachhe mara mind me a scene atlo clear che ne k Navratri ma te kayu hatu tu apda banne ni story mukis and me mane kayu tu repost karis and me jyare haa padi hati ti bhaiii tu literally kudi rai hati like yrrr ketli khush hati a joine mane atlu saru lagyu su kav mee su j kav randomly a vaat yaad karine khush thav k tu aatli nani vaat thi kelti khush thai rai ti🥰🥰🥰🥰🥰
+
+and pachi photos padavta jyare apda banne ni vari aavi tyare j khush thai ne aavi ne mane lapai gayi bro I felt so good km daiict ma hugya pachi jyare tu aam aavi 😘😘😘😘😘
+
+tane bav ajib lagse pn oddo ma gaya hata tyare randomly apde j love you love you keta hata
+
+jyare mino kav and tu kav mio bol bro yrrr su kav ketlu saru lage koi manas aavu hakk thi k
+
+Navratri ma tu gusse hati and pacha jata hata tyare rickshaw ma 1st time te mane cheek to cheek touch karva didhu tu me tane kayu tu a bav bav pyar aave tyare karu but tu koi divas nai ne a divas a karva didhu i loved that ik a divas km kai nati boli but bav achhu lagu tu
+
+hackathons ma spend karelo badho time bav mast hato mane koi no sath aaj pela kyare nai gamyo moonira koi no nai
+
+
+m to bav badha che but this are the best and this will stay with me forever baki tara mate aeva kai khas hoy to k j mane
+
+hu khav na k suvu na tyare tu gusso karti.....
+aa badhu lakhta lakhta mane sachi bav lagi aavyu k apde su hoya karta hata ne su thai gaya moonira koi na aava thi time ma upar niche thay behaviour ma thai jaay???really??? tane ekli ne nai keto hu potane pn atlo j guilty manu chu but hu apda banne ne question karu chu tane ekli k mane nai apda banne ne to us samju chu ne "US"
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -406,9 +622,17 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 12,
-        title: "Section 12",
+        title: "THANK YOU",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`for me this friendship means 🫠🫠🫠
+atlu dhyan may be hetvi a pn natu rakhyu na na rakhyu tu bav rakhti ti but tu j j karyu karu chu thank you for everything MINNOO thank you so much I have done nothing upar thi radavi hurt kari gusso apavo heran nothing did good but still tu bav saru rakhyu bav saru treat karyo reall thank you sooo muchh
+thank you for making my life more brighter
+thank you for understanding me i thought no one can but then i found you
+thank you for being with me maro aavo nature behaviour accept karva
+thank you for giving me so much beautiful time and memories that i can have rest of my life
+thank you moonira coming in my life()
+ha ha have nai bolti k boyfriend jevu lakhe badhu but you are more important to me than you xyz...yaaad rakh j hu biji vaar nai madu ne bestie to banai lais pn challange che mara jevo nai made samjuuuu😤😤😤
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -418,9 +642,29 @@ export const BIRTHDAY_CONFIG = {
       },
       {
         id: 13,
-        title: "Section 13",
+        title: "last thing",
         salutation: "Dearest Miioo,",
-        paragraphs: [],
+        paragraphs: [`ik I am too obsessed with you(and you are not😔😔pela hati have nai) kai kari na sakay have aema to chhodo
+
+have vanchya pachi thatu hase kevo chodu che kevu kevu notice kare its my nature small things affects to su kari saku bhai but this are things i wanted to talk but idk why just boli nato sakto atle ik te bav puchu mane madya tyare but......sorry aatli heran karva and sorry ans na aapva sorry aavu chup chup reva 
+
+but thing is that aama bav badhi aevi vastu a che j bav thi lakhi hati alg alg mood ma lakhyu che to che badhu j sachu but khotu lagyu hoy na gami hoy koi vaat to sorry tari gand sachu sambhdvu pade bday pr mood bagadvano intention nato but badhu sachu che
+
+banavanu me 26 oct no aa banavu chu so vachhe jagda thaya tu ignore karyo hoy 😒😒 to mood khrb hoy aevu badhu thayu hoy to aeva ma lakhyu che to  mind na karti nai kv kar j mind kar j karvu j joiye 
+
+Always REMEMBER must do na karu to su karu but haa::
+jagdo thase vaat nai kariye future ma hu text call na karu game te thayu hoy apda vachhe but just a call just a,
+just one call HINATA and yk what will happened
+
+yes that's all(that's all means not all aato just 15-20% che bav badhu baki che chhod tu kantali gayi hais)
+
+I wish and pray for your better future better life better health and wealth and curse you to be my bestie in every universe really and if there is concept of other life or rebirth I wish to have same family and want to grow up with you from starting this is my actucal wish
+
+byby tata good night(m to hu jagu j chu but dont want to talk just happy birthday badha k mane j kevu hatu a badhu kai didhu and kale apde nai madi raya sachi nai puchti km bas amj nai)
+
+AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jyare tane sunvu hoy ne tyare j bol j baki life time nai😤😤)
+
+`],
         closing: "",
         sender: "",
         linkLabel: "Clip for You ↗",
@@ -428,6 +672,7 @@ export const BIRTHDAY_CONFIG = {
         videoSrc: getSectionVideoSrc(13),
         imageSrc: "/images-for-main-page/13.jpg",
       }
+      
     ]
   },
 
@@ -445,12 +690,12 @@ export const BIRTHDAY_CONFIG = {
     albumCover: sadCover,
     background: sadBg,
     messages: [
-      "hyyyy",
-      "hueiry",
-      "Not every beautiful moment was meant to last forever... ♡",
-      "We didn't say goodbye, but the silence said everything... ♡",
-      "I still look for you in the songs we used to love... ♡",
-      "Holding on to the memories that time could never fade... ♡",
+      "this is all my pain in this images",
+      "literally tu boli k dar 4 divas a aa vvat lave so nai kav have kyare khus re",
+      "bhai vanch sharam aavi joiye ",
+      "bolta 1 vaar na sochyu",
+      "su chia ?? kasu nai we are strangers from today yaad rakhi le",
+      "this is very true proof pn che jaa atyare j insta ma joi le and haju bav badhu che pn bday che atle nai kevu",
       "A quiet echo of words that we never got to say... ♡",
       "Stars still shine even in the darkest parts of the night... ♡",
       "Every memory has its own bittersweet melody... ♡",
@@ -481,11 +726,26 @@ export const BIRTHDAY_CONFIG = {
     subtitle: "A collection of our happiest moments... ♡",
     coverMessage: "A timeless collection of our happiest smiles & unforgettable moments ♡",
     messages: [
-      "Every smile shared with you becomes a treasured memory... ♡",
-      "Pure joy captured in the golden light of sunset... ♡",
-      "Your laughter is my favorite sound in the whole universe... ♡",
-      "Adventures and quiet moments, every second with you is magic... ♡",
-      "Here's to a lifetime of smiles, warmth, and sunny days together... ♡"
+      "yaad che kasu ?? ",
+      "joi ne yaad aav che apde su hoya karta ta ",
+      "😊😊😊😊",
+      "this is you used to be with me and i loved that yrr😘😘😘",
+      "cutiee hai re tu meri 🥰🥰",
+      "i wish fari apde sathe hackathons ma jaiye ne full day sathe enjoy kariye taru idk but me bv j khush hoto tya tara sathe",
+      "beautifull betuu🥰🥰",
+      "i miss this old us but tane farak nai padto chhod i love to read old chats sometimes",
+      "no caption needed",
+      "no caption needed",
+      "fari hath na lagavti hakk nathi taro have😤😤",
+      "no caption needed",
+      "ik im bestie i mean i was but i melted man 🫠🫠🫠",
+      "and i am scared of you ",
+      "dayan harami",
+      "1 no mc",
+      "fir kabhi nahi suna mene sayad ab nahi karti hogi  😔😔  🥺🥺",
+      "1 no mc",
+      "btw yakuta sathe aa pout karto pic mast aavyo che",
+      "you are always my cutie bachhuu my cute small babyyy🥰🥰😘😘",
     ],
     // Optional: override items explicitly if desired
     items: []
@@ -543,317 +803,353 @@ export const BIRTHDAY_CONFIG = {
     questions: [
       {
             "id": 1,
-            "question": "What was the very first thought when our paths crossed?",
+            "question": "you still like to be with me ??",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🌅",
-                        "text": "Something special is about to begin",
-                        "message": "That gentle intuition turned out to be the truest thing ever. Every day since has proven it right. ♡"
+                        "emoji": "",
+                        "text": "yess",
+                        "message": "thank you ♡"
                   },
                   {
                         "id": "option-2",
-                        "emoji": "☀️",
-                        "text": "Her smile is brighter than everything else",
-                        "message": "That bright, effortless smile of yours has a way of turning ordinary moments into pure warmth. ♡"
+                        "emoji": "",
+                        "text": "noo",
+                        "message": "ik sorry"
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🌆",
-                        "text": "I wonder what she's really like",
-                        "message": "Getting to know the depth, kindness, and beauty of who you are has been the greatest joy. ♡"
+                        "emoji": "",
+                        "text": "will ans personally",
+                        "message": "okay tell me in person please i will be happy"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🌙",
-                        "text": "A feeling of quiet peace right away",
-                        "message": "Even from the very start, being around you felt comfortable and familiar, just like home. ♡"
+                        "emoji": "",
+                        "text": "dont want to tell ",
+                        "message": "ik ans already"
                   }
             ]
       },
       {
             "id": 2,
-            "question": "Which little memory from the start do you look back on most fondly?",
+            "question": "you hate me ??",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🌙",
-                        "text": "Late night conversations that never ended",
-                        "message": "Losing track of time talking with you felt like the easiest, sweetest thing in the world. ♡"
+                        "emoji": "😌",
+                        "text": "yesss",
+                        "message": "ik that"
                   },
                   {
                         "id": "option-2",
-                        "emoji": "🎶",
-                        "text": "The songs we shared back then",
-                        "message": "Every melody from those days still brings back the exact feeling of butterflies and excitement. ♡"
+                        "emoji": "😊",
+                        "text": "yess",
+                        "message": "ik you are lying "
                   },
                   {
                         "id": "option-3",
-                        "emoji": "☕",
-                        "text": "Uncontrollable laughing over silly things",
-                        "message": "Your laugh is truly magnetic. Hearing you giggle remains my favorite sound in the whole world. ♡"
+                        "emoji": "",
+                        "text": "dont want to ans",
+                        "message": "ik you really  do"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "✨",
-                        "text": "The very first heartfelt confession",
-                        "message": "Opening up and feeling so genuinely understood is something I will cherish for a lifetime. ♡"
+                        "emoji": "",
+                        "text": "nothing to say ",
+                        "message": ""
                   }
             ]
       },
       {
             "id": 3,
-            "question": "What is your idea of the ultimate cozy date together?",
+            "question": "i have hurt you a lot???",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🍿",
-                        "text": "Snuggled under blankets watching cozy movies",
-                        "message": "Warm blankets, favorite snacks, and your shoulder to lean on—pure perfection! ♡"
+                        "emoji": "",
+                        "text": "yes ofc ",
+                        "message": "mara thi su expect karis"
                   },
                   {
                         "id": "option-2",
-                        "emoji": "🧺",
-                        "text": "A sunny outdoor picnic by the river & grass",
-                        "message": "Just like our beautiful picnic cover: open skies, gentle breezes, and endless talks. ♡"
+                        "emoji": "",
+                        "text": "no",
+                        "message": "juth matt bol ik i have"
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🌃",
-                        "text": "A peaceful rooftop under the stars and city lights",
-                        "message": "Looking at the glowing horizon while holding hands in the quiet night breeze. ♡"
+                        "emoji": "",
+                        "text": "no ans ",
+                        "message": "juthhu nai sach bol khotu nai lage"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🍲",
-                        "text": "Cooking a delicious meal together while making a mess",
-                        "message": "Tasting sauces, laughing at clumsy mistakes, and eating together with love. ♡"
+                        "emoji": "",
+                        "text": "nothing to say",
+                        "message": ""
                   }
             ]
       },
       {
             "id": 4,
-            "question": "When we laugh the hardest, what is usually the reason?",
+            "question": " tu mne hmna thi buli gayi??",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🤪",
-                        "text": "An inside joke that nobody else on earth understands",
+                        "emoji": "",
+                        "text": "yes haa ofc bhuli j gayi chu",
                         "message": "Those one-word glances that trigger uncontrollable giggles are the best! ♡"
                   },
                   {
                         "id": "option-2",
-                        "emoji": "🙈",
-                        "text": "One of us doing something hilariously clumsy",
-                        "message": "Embarrassing moments turned into the purest shared memories forever. ♡"
+                        "emoji": "",
+                        "text": "no ",
+                        "message": "chl chl mc nikl"
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🎭",
-                        "text": "Exaggerated impressions and silly voices",
+                        "emoji": "",
+                        "text": "aree yrr mc koi na aava thi sav aavu",
                         "message": "Goofing around and acting ridiculous together is the sweetest therapy. ♡"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "😂",
-                        "text": "Laughing just because the other person is laughing",
+                        "emoji": "",
+                        "text": "aevu nathi che aevu hatt tu nai gamti mane",
                         "message": "Contagious joy! Your laugh always sparks mine without fail. ♡"
                   }
             ]
       },
       {
             "id": 5,
-            "question": "What's an adorable habit you have that always brings a smile?",
+            "question": "have vaato chupave che??",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🙈",
-                        "text": "Getting shy and hiding your face when complimented",
-                        "message": "That gentle bashful reaction is one of the cutest sights in the world! ♡"
+                        "emoji": "",
+                        "text": "yes",
+                        "message": " ik kevani jarur nai"
                   },
                   {
                         "id": "option-2",
-                        "emoji": "☕",
-                        "text": "Holding a warm mug with both hands like a cozy bear",
-                        "message": "It's the coziest picture ever—pure comfort and sweetness! ♡"
+                        "emoji": "",
+                        "text": "no ",
+                        "message": "1 khechi ne mari dais"
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🤏",
-                        "text": "Making little excited expressions when good food arrives",
-                        "message": "The happy food dance or that little eager sparkle is unbeatable! ♡"
+                        "emoji": "",
+                        "text": "amuk ",
+                        "message": "haa hve to personal aavi gayu badhu"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🧸",
-                        "text": "Hugging a pillow tightly while listening intently",
-                        "message": "Your soft, gentle nature shines through in the sweetest ways. ♡"
+                        "emoji": "",
+                        "text": "optin 4 ",
+                        "message": "su baki rakhyu che jova aavi aahi"
                   }
             ]
       },
       {
             "id": 6,
-            "question": "What is your secret superpower in daily life?",
+            "question": "que nai kav chu hu tane",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🪄",
-                        "text": "Making everyone around you feel warm and valued",
-                        "message": "You have an innate gift of spreading kindness wherever you step. ♡"
+                        "emoji": "",
+                        "text": "1 phone nati aapti na gamud",
+                        "message": ""
                   },
                   {
                         "id": "option-2",
-                        "emoji": "💡",
-                        "text": "Always finding the silver lining in tough times",
-                        "message": "Your optimistic spirit is a beacon of light when things feel dark. ♡"
+                        "emoji": "",
+                        "text": "2 site na vanchavi aevu to su j personal che mane nai batavi sakti",
+                        "message": "httt bc mc htt httt nai jovu kasu nai vanchvu"
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🎨",
-                        "text": "Spotting beauty in little things others overlook",
-                        "message": "You appreciate the sky, the flowers, and the quiet wonders of life. ♡"
+                        "emoji": "",
+                        "text": "3 bhai mara thi su chupavanu yrr",
+                        "message": ""
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🌸",
-                        "text": "Bringing peace into chaotic situations",
-                        "message": "Your calm, grounded presence brings reassurance to everyone. ♡"
+                        "emoji": "",
+                        "text": "4 really i am so hurt",
+                        "message": ""
                   }
             ]
       },
+      // {
+      //       "id": 7,
+      //       "question": "What is the biggest wish for your special birthday year ahead?",
+      //       "options": [
+      //             {
+      //                   "id": "option-1",
+      //                   "emoji": "🕊️",
+      //                   "text": "Deep inner peace, good health, and calm minds",
+      //                   "message": "May your heart always be light, your body healthy, and your spirit calm. ♡"
+      //             },
+      //             {
+      //                   "id": "option-2",
+      //                   "emoji": "🚀",
+      //                   "text": "Exciting new achievements and fulfilling goals",
+      //                   "message": "I believe in you completely! You have the talent and drive to touch the sky. ♡"
+      //             },
+      //             {
+      //                   "id": "option-3",
+      //                   "emoji": "✈️",
+      //                   "text": "Traveling to dreamy destinations and scenic wonders",
+      //                   "message": "May this year take you to breathtaking sights that take your breath away! ♡"
+      //             },
+      //             {
+      //                   "id": "option-4",
+      //                   "emoji": "💖",
+      //                   "text": "Endless laughter, love, and sweet company",
+      //                   "message": "Surrounded by genuine warmth and people who cherish you always. ♡"
+      //             }
+      //       ]
+      // },
       {
             "id": 7,
-            "question": "What is the biggest wish for your special birthday year ahead?",
-            "options": [
-                  {
-                        "id": "option-1",
-                        "emoji": "🕊️",
-                        "text": "Deep inner peace, good health, and calm minds",
-                        "message": "May your heart always be light, your body healthy, and your spirit calm. ♡"
-                  },
-                  {
-                        "id": "option-2",
-                        "emoji": "🚀",
-                        "text": "Exciting new achievements and fulfilling goals",
-                        "message": "I believe in you completely! You have the talent and drive to touch the sky. ♡"
-                  },
-                  {
-                        "id": "option-3",
-                        "emoji": "✈️",
-                        "text": "Traveling to dreamy destinations and scenic wonders",
-                        "message": "May this year take you to breathtaking sights that take your breath away! ♡"
-                  },
-                  {
-                        "id": "option-4",
-                        "emoji": "💖",
-                        "text": "Endless laughter, love, and sweet company",
-                        "message": "Surrounded by genuine warmth and people who cherish you always. ♡"
-                  }
-            ]
-      },
-      {
-            "id": 8,
             "question": "Where is one dream place we must visit together one day?",
             "options": [
                   {
                         "id": "option-1",
                         "emoji": "🏔️",
-                        "text": "Serene snow-capped mountains and cozy cabins",
-                        "message": "Sitting by a crackling fireplace watching snow fall softly outside. ♡"
+                        "text": "bata me le chalunga",
+                        "message": ""
                   },
                   {
                         "id": "option-2",
                         "emoji": "🌊",
-                        "text": "A tropical crystal beach with golden sunset skies",
-                        "message": "Listening to gentle waves and walking barefoot in the warm sand. ♡"
+                        "text": "have aavani ichha nathi pn tara mate aavis",
+                        "message": ""
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🌸",
-                        "text": "Cherry blossom gardens and fairytale pathways",
-                        "message": "Underneath pastel pink petals, just like a scene from a romantic movie. ♡"
+                        "emoji": "",
+                        "text": "k pachi tane pn nai aavu??",
+                        "message": ""
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🏙️",
-                        "text": "A vibrant cultural city with lights and music",
-                        "message": "Strolling through ancient streets and enjoying midnight city lights. ♡"
+                        "emoji": "",
+                        "text": "jaldi ans aap j hu mari jau a pela",
+                        "message": ""
                   }
             ]
       },
       {
-            "id": 9,
+            "id": 8,
             "question": "What promise should we make to each other for the future?",
             "options": [
                   {
                         "id": "option-1",
-                        "emoji": "🤝",
-                        "text": "To always talk things through with kindness and patience",
-                        "message": "Patience and soft words can weather any storm that comes our way. ♡"
+                        "emoji": "",
+                        "text": "gantta na promise badha todi nakhya te",
+                        "message": ""
                   },
                   {
                         "id": "option-2",
-                        "emoji": "🎈",
-                        "text": "To never lose our playful spirit and silly laughs",
-                        "message": "No matter how old we grow, we'll keep the joy of our young hearts alive. ♡"
+                        "emoji": "",
+                        "text": "and tane to nathi gamtu ne promise",
+                        "message": ""
                   },
                   {
                         "id": "option-3",
-                        "emoji": "🛡️",
-                        "text": "To stand by each other through both sunshine and rain",
-                        "message": "In every victory and every challenge, you will never have to walk alone. ♡"
+                        "emoji": "",
+                        "text": "yaad che mne su boli ti k tu vaato vaato ma promise lai lidha",
+                        "message": "♡"
                   },
                   {
                         "id": "option-4",
-                        "emoji": "🌟",
-                        "text": "To keep encouraging each other's wildest dreams",
-                        "message": "Your cheerleader forever—always lifting you up toward your dreams! ♡"
+                        "emoji": "",
+                        "text": "lai lidha??hatt mane have kai nai karva tara sathe to nai j",
+                        "message": ""
                   }
             ]
       },
-      {
-            "id": 10,
-            "question": "And finally: what is today all about for you?",
-            "options": [
-                  {
-                        "id": "option-1",
-                        "emoji": "🎉",
-                        "text": "Celebrating the amazing human being you are!",
-                        "message": "Today is YOUR day, and the world is infinitely better because you exist in it! ♡"
-                  },
-                  {
-                        "id": "option-2",
-                        "emoji": "🎂",
-                        "text": "Eating delicious cake, unwrapping wishes, and smiling!",
-                        "message": "May every single bite and wish bring you pure joy and happiness! ♡"
-                  },
-                  {
-                        "id": "option-3",
-                        "emoji": "❤️",
-                        "text": "Feeling how deeply and truly cherished you are",
-                        "message": "You are treasured beyond words, today, tomorrow, and every day after. ♡"
-                  },
-                  {
-                        "id": "option-4",
-                        "emoji": "✨",
-                        "text": "Starting the best, most magical year of your life!",
-                        "message": "Happy Birthday Miioo! Here is to the happiest, brightest year yet! 🎉💖✨"
-                  }
-            ]
-      }
+      // {
+      //       "id": 10,
+      //       "question": "And finally: what is today all about for you?",
+      //       "options": [
+      //             {
+      //                   "id": "option-1",
+      //                   "emoji": "🎉",
+      //                   "text": "Celebrating the amazing human being you are!",
+      //                   "message": "Today is YOUR day, and the world is infinitely better because you exist in it! ♡"
+      //             },
+      //             {
+      //                   "id": "option-2",
+      //                   "emoji": "🎂",
+      //                   "text": "Eating delicious cake, unwrapping wishes, and smiling!",
+      //                   "message": "May every single bite and wish bring you pure joy and happiness! ♡"
+      //             },
+      //             {
+      //                   "id": "option-3",
+      //                   "emoji": "❤️",
+      //                   "text": "Feeling how deeply and truly cherished you are",
+      //                   "message": "You are treasured beyond words, today, tomorrow, and every day after. ♡"
+      //             },
+      //             {
+      //                   "id": "option-4",
+      //                   "emoji": "✨",
+      //                   "text": "Starting the best, most magical year of your life!",
+      //                   "message": "Happy Birthday Miioo! Here is to the happiest, brightest year yet! 🎉💖✨"
+      //             }
+      //       ]
+      // }
 ],
 
     // Final Message for You screen (after Question 10):
     finalMessage: {
       buttonText: "Message for You",
-      heading: "A Very Special Message Just for You ♡",
-      paragraphs: [
-        "Dearest Miioo, every question and memory we walked through today is just a small glimpse of the warmth, laughter, and joy you bring into my world.",
-        "You are more precious than words could ever convey. Thank you for being your wonderful, radiant, kindhearted self every single day.",
-        "May this new chapter overflow with health, unending happiness, peace in your heart, and the fulfillment of every single dream you hold dear. Happy Birthday from the deepest place in my heart! ✨💖"
-      ],
-      closing: "With all my love and devotion,",
-      signature: "Forever & Always ❤️",
+      heading: "THIS IS MY LAST MSG TO YOU.... ♡",
+      paragraphs: [`ik bav bakwas kari chukyo chu like bas lakhto gayo ne aatlu badhu thai gayu yrr and tu bore thai gayi have to tane ungh pn aava lagi hase kai nai short ma patavi dais
+
+idk last daiict pachi j sorry keva banavi ti gamu tu k nai te kai kayu j natu but i hope aa time a game bhai 26 oct thi banavu yrr and 1-1 vastu jate banavi che 1 image ma 50 vaar changes karya hase ne banai hase
+
+gani complains che haju but bhuli gayo hais badhu na lakhay have atle nai lakhyu aato bas thodu j che ha ha tu sochis aa thodu?? but have su karu tara sathe bav badhi vaat karvi hoy che to su karu.....
+
+have m sochu chu ne right side me kon che brbr apde
+you like mountains tya pn javu j pade ne 
+tane gamtu to karvu j pade ne 
+
+i just want to say yrrr tu mara thi naraj nai reh ne nai gamtu yrrr mane gamtu nai rai sakto bhad ma gayi maturity simply nai gamtu tara vagar ok baki tari marzi j karvu hoy a kar and ha fuck you sali ek no besharam hate you atlu to duniya ma koi ne nai karyu hoy 😤😤😤
+
+yk what I really miss you and hug you so tightly like before jor thi dabai dav a vadu but not anymore I won't do it again I don't want you nikli jaa ik taro bday che but me seriously bav j disappointed kai sakay chu
+
+and haa na have tu maru small baby mino betu nanu bachhu even miioo pn nathi,
+na have hu taru dick baby big baby devii betu bacchhu even debu kai pn nathi,tera koi haq nai and dont you dare to touch me or my cheeks butt or chest never ever again
+apde banne ek bija na kai pn nathi okk samji leje you are moonira and i am devam okk😤😤😤
+
+ik i am not a good frined really sorry really fucking very bad person and just want to say sorry i wont bother you again ever and this is gift i talked about givin month later
+seriously want to say i am not hurt not angry nothing just feeling so bad so so so bad i cant explain and this made me like this video here really 
+
+and i want to say 
+
+and still i want you yrrr but hu fari atlo comfortable thai jais and touchy touchy tane nai game and 
+
+kai pn kav badhu bagdyu a pela apdo bond bav mast hato really mtlb bro its was best just think but it was...... 
+
+
+nikli jaa msg call karti nai maar khais gado sambhdis kai special treatment nai made aaje su thayu bday che nai made
+
+and ha me kale k aaje jyare vanchu chu sache tane nai madvano nai aavu by
+
+once again HAPPY BIRTHDAY MIIIOOOO I WILL ALWAYS PRAY FOR YOUR BEST AND YOUR HEALTHY AND WEALTHY LIFE AND YOU ALWAYS STAY HAPPY AND HAVE WHATEVRY YOU WANT AND MAY NOT MEET PERSON LIKE ME AGAIN...MOONIRA REALLY FUCKING SO HAPPY TO HAVE YOU IN LIFE I HAVE MADE BEST MEMORIES I WILL CHERISH THIS MEMORIES AND YOU FOR REST OF MY LIFE AND YESS YOU ARE MY FAMILY AND PART OF MY HEART AND IK I WILL NEVER HAVE ANY FRIEND LIKE YOU AND YOU ARE PART OF MY 7 MINUTES BACHUUU
+
+and one and only last time aaj pachi nai sambhdava made kyare pn(tne su farak pade tne to m pn nai sambhdvu hoy)
+
+I LOVE YOU BACHHUU FOREVER AND AND EVER 😊😊😊
+
+right side me dekhay che ne aww cute nai bolti tara lidhe aavu feeling aave mane you made me cry really i hate you 
+finally last fuck evrything fuck me i want you happy 🥰🥰🥰 byyeeeeeeeee.....
+`],
+      closing: "",
+      signature: ``,
 
       // ========================================================================
       // FINAL MESSAGE MEDIA CONFIGURATION (STORED IN public/last-msg/)
@@ -877,8 +1173,8 @@ export const BIRTHDAY_CONFIG = {
   // ============================================================================
   // Edit this string to change the password.
   // ONLY this exact password is accepted. No old, default, or alternate passwords work.
-  secretPassword: "betu",
-  passwordHint: "The secret password is her sweet nickname... (Miioo) ♡",
+  secretPassword: "betu-bachhu-Dickbaby-bigbaby-debuu",
+  passwordHint: "The secret password is nicknames... ♡",
 
   countdownPage: {
     // 1. Personal Message (opened by "Message For You" button on countdown page)
