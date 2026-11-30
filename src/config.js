@@ -170,8 +170,8 @@ export const BIRTHDAY_CONFIG = {
   coverTargetDate: null,
 
   openingCountdown: {
-    targetDate: "2026-11-30", // e.g. "2026-11-20"
-    targetTime: "00:00:50", // in IST (UTC+05:30)
+    targetDate: "2026-12-03", // e.g. "2026-11-20"
+    targetTime: "00:30:00", // in IST (UTC+05:30)
   },
 
   // Fallback target date if referencing generic property
@@ -189,8 +189,8 @@ export const BIRTHDAY_CONFIG = {
   firecrackerTargetDate: null,
 
   secondCountdown: {
-    targetDate: "2026-11-30", // e.g. "2026-11-20"
-    targetTime: "19:00:00", // in IST (UTC+05:30)
+    targetDate: "2026-12-03", // e.g. "2026-11-20"
+    targetTime: "18:30:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================
@@ -377,7 +377,7 @@ kn ik how to let go...next please
         paragraphs: [`mane thoda time pela jyare tu shadi ma busy hati tyare realize thayu k i am still that old devam same as that old one yk hu koni vaat karu chu
 its just k hu tara sathe j change thayo chu cause you are special to me
 idk how to tell or make you feel special but i hope you know that you are very veryyyyyyyy special to me and i am only comfortable with you only YOU samjuuu
-nana bacha jevi harkato mood kharab hovu to sav thi pela tara baju jevu hu kai kharab thay sau thi pela tari yaad aave mane
+nana bacha jevi harkato mood kharab hovu to sav thi pela tara baju jovu hu kai kharab thay sau thi pela tari yaad aave mane
 you are not girlfriend but reall yrr savar uthu tyare sui thi pela tari j vichar aave ne suta pn last though tu j hovv...ik tu kais kevi vaato kare yrr mane nai gamut aa badhu saru pn mane kevu che keva de mane
 ik k mane tara jevu koi nai samjtu ne nai samje koi pn nai made tara jevu(ha tu man ma bakwas karis aevu na hoy kok nu kok pakku madse but tu dar vakhate sachi na hov let me remind you hu dar vakhate sacho hov chu okayy)
 gani vaar thought aave k jyare tu nai hov tyare su karis km k tu AADAT bani  gayi chu nai rehvatu tara vagar and ik a divas aavse ik but su karu accept karva j ready nathi and ek vastu confirm che k hu aatlo open fari kyare koi sathe nai thavano its 100000% pakki baaat hai
