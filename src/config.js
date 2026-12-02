@@ -804,7 +804,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
     questions: [
       {
             "id": 1,
-            "question": "you still like to be with me ??",
+            "question": "you still like to be with me ??(click option)",
             "options": [
                   {
                         "id": "option-1",
@@ -845,7 +845,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
                   {
                         "id": "option-2",
                         "emoji": "😊",
-                        "text": "yess",
+                        "text": "noo",
                         "message": "ik you are lying "
                   },
                   {
@@ -858,7 +858,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
                         "id": "option-4",
                         "emoji": "",
                         "text": "nothing to say ",
-                        "message": ""
+                        "message": "ik you do"
                   }
             ]
       },
@@ -900,7 +900,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
                         "id": "option-1",
                         "emoji": "",
                         "text": "yes haa ofc bhuli j gayi chu",
-                        "message": "Those one-word glances that trigger uncontrollable giggles are the best! ♡"
+                        "message": "marr khais juthhi"
                   },
                   {
                         "id": "option-2",
@@ -912,13 +912,13 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
                         "id": "option-3",
                         "emoji": "",
                         "text": "aree yrr mc koi na aava thi sav aavu",
-                        "message": "Goofing around and acting ridiculous together is the sweetest therapy. ♡"
+                        "message": "♡"
                   },
                   {
                         "id": "option-4",
                         "emoji": "",
                         "text": "aevu nathi che aevu hatt tu nai gamti mane",
-                        "message": "Contagious joy! Your laugh always sparks mine without fail. ♡"
+                        "message": "♡"
                   }
             ]
       },
@@ -954,13 +954,13 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
       },
       {
             "id": 6,
-            "question": "que nai kav chu hu tane",
+            "question": "question nai kav chu hu tane",
             "options": [
                   {
                         "id": "option-1",
                         "emoji": "",
-                        "text": "1 phone nati aapti na gamud",
-                        "message": ""
+                        "text": "1 phone nati aapti na gamu",
+                        "message": "♡"
                   },
                   {
                         "id": "option-2",
@@ -972,13 +972,13 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
                         "id": "option-3",
                         "emoji": "",
                         "text": "3 bhai mara thi su chupavanu yrr",
-                        "message": ""
+                        "message": "♡"
                   },
                   {
                         "id": "option-4",
                         "emoji": "",
                         "text": "4 really i am so hurt",
-                        "message": ""
+                        "message": "♡"
                   }
             ]
       },
