@@ -21,6 +21,7 @@ export default function CoverPage({
   targetDate,
   onProceedToMain,
   celebrationSignal = 0,
+  previewResetKey = 0,
   onSecondCountdownComplete,
 }) {
   const containerRef = useRef(null);
@@ -56,6 +57,17 @@ export default function CoverPage({
       setCelebrationStage('idle');
     }
   }, [celebrationSignal]);
+
+  // Reliable targeted reset for "Click & See Magic" (works even when celebrationSignal is already 0)
+  const prevResetKeyRef = useRef(previewResetKey);
+  useEffect(() => {
+    if (previewResetKey > 0 && previewResetKey !== prevResetKeyRef.current) {
+      prevResetKeyRef.current = previewResetKey;
+      prevSignalRef.current = 0;
+      setCrackersActive(false);
+      setCelebrationStage('idle');
+    }
+  }, [previewResetKey]);
 
   // When Timer 2 on the rooftop wall hits 00:00:00:00:
   // Launch colorful crackers/fireworks in open sky and start welcome song

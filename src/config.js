@@ -172,7 +172,7 @@ export const BIRTHDAY_CONFIG = {
 
   openingCountdown: {
     targetDate: "2026-12-03", // e.g. "2026-11-20"
-    targetTime: "02:02:00", // in IST (UTC+05:30)
+    targetTime: "02:24:00", // in IST (UTC+05:30)
   },
 
   // Fallback target date if referencing generic property
@@ -191,7 +191,7 @@ export const BIRTHDAY_CONFIG = {
 
   secondCountdown: {
     targetDate: "2026-12-03", // e.g. "2026-11-20"
-    targetTime: "02:03:00", // in IST (UTC+05:30)
+    targetTime: "02:23:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================

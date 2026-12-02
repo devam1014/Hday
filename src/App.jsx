@@ -148,6 +148,7 @@ export default function App() {
 
   // Signal to trigger fireworks celebration on Firecracker page (0 = idle, >0 = celebrate)
   const [celebrationSignal, setCelebrationSignal] = useState(initialExperienceState.celebrationSignal);
+  const [previewResetKey, setPreviewResetKey] = useState(0);
 
   // Timer 1: Cover / Blurred Countdown Page Target Date (IST)
   const [coverTargetDate, setCoverTargetDate] = useState(getInitialCoverTarget);
@@ -343,6 +344,8 @@ export default function App() {
     try { audioController.handleUserInteraction(); } catch (_) {}
     audioController.resetWelcomeSongSession();
     setCelebrationSignal(0);
+    try { audioController.primeWelcomeAudioInGesture(); } catch (_) {}
+    setPreviewResetKey((key) => key + 1);
     const future = new Date(Date.now() + 10 * 1000);
     setFirecrackerTargetDate(future.toISOString());
     setStage('fireworks');
@@ -432,6 +435,7 @@ export default function App() {
           <CoverPage
             targetDate={firecrackerTargetDate}
             celebrationSignal={celebrationSignal}
+            previewResetKey={previewResetKey}
             onProceedToMain={handleHeartButtonClick}
             onSecondCountdownComplete={handleSecondCountdownComplete}
           />
