@@ -1112,7 +1112,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
 
 pela to images github pr upload karya a mane na maja aavi and bhenchod khbr tne me aakhu 1 month dhyan rakhyu k antigravity ne images and j me tara mate lakhyu na made hu images delete karu prompt aapu pachi pachi nakhu test karu fari delete prompt test pn aaje 29 a 1 vaar badhu bhuli gayo ne amj antigravity ne badhu aa me lakhyu and images madi gayi 😭😭😭😭😭😭😭 bv try karyu pn gaya raya bhul thai gayi sorry
 
-idk last daiict pachi j sorry keva banavi ti gamu tu k nai te kai kayu j natu but i hope aa time a game bhai 26 oct thi banavu yrr and 1-1 vastu jate banavi che 1 image ma 50 vaar changes karya hase ne banai hase
+idk last daiict pachi j sorry keva banavi ti gamu tu k nai te kai kayu j natu but i hope aa time a game bhai 26 oct thi banavu yrr and 1-1 vastu jate banavi che 1 image ma 50 vaar changes karya hase ne banai hase and yk what me jevu vicahryu tu ne  anea this 20-30% j banyu yrr 1 to time ochho exam and chatgpt nu premium pati gayu atle bas aatlu j banai sakyo and try karyo che error na aave 
 
 gani complains che haju but bhuli gayo hais badhu na lakhay have atle nai lakhyu aato bas thodu j che ha ha tu sochis aa thodu?? but have su karu tara sathe bav badhi vaat karvi hoy che to su karu.....
 
@@ -1148,6 +1148,7 @@ and one and only last time aaj pachi nai sambhdava made kyare pn(tne su farak pa
 
 I LOVE YOU BACHHUU FOREVER AND AND EVER 😊😊😊
 
+vidoe ma che aevu kari ne batav to may be maaf kari dais may be ok but ik tu nai kare chhod to
 right side me dekhay che ne aww cute nai bolti tara lidhe aavu feeling aave mane you made me cry really i hate you 
 finally last fuck evrything fuck me i want you happy 🥰🥰🥰 byyeeeeeeeee....
 `],
