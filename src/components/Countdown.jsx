@@ -150,16 +150,18 @@ export default function Countdown({ targetDate, onComplete }) {
     }
 
     const intervalId = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (targetDate) {
-          const updated = calculateTimeLeft(targetDate);
-          if (updated.isCompleted && !hasTriggeredComplete.current) {
-            hasTriggeredComplete.current = true;
-            clearInterval(intervalId);
-            onCompleteRef.current?.();
-          }
-          return updated;
+      if (targetDate) {
+        const updated = calculateTimeLeft(targetDate);
+        setTimeLeft(updated);
+        if (updated.isCompleted && !hasTriggeredComplete.current) {
+          hasTriggeredComplete.current = true;
+          clearInterval(intervalId);
+          onCompleteRef.current?.();
         }
+        return;
+      }
+
+      setTimeLeft((prev) => {
 
         let { days, hours, minutes, seconds } = prev;
         seconds -= 1;

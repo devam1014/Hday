@@ -45,11 +45,17 @@ export class AudioController {
     this.welcomeAudio = null;
     this.welcomeFinishedForSession = false;
     this.isWelcomePlaying = false;
+    this.isWelcomePlayPending = false;
+    this.welcomeAutoplayBlocked = false;
+    this.welcomeAudioPrimed = false;
+    this.welcomeShouldPlayNow = false;
+    this.welcomePlayToken = 0;
+    this.welcomePlayPromise = null;
+    this.welcomeListeners = new Set();
 
     // Web Audio AudioContext & user gesture retry management
     this.audioCtx = null;
     this.pendingAutoplayTheme = null;
-    this.pendingWelcomeSong = false;
     this.hasSetupRetryListener = false;
 
     // Initialize the independent section players
@@ -283,11 +289,16 @@ export class AudioController {
     }
 
     // Also unconditionally pause fireworks celebration welcome song if active theme is not fireworks/welcome
-    if (activeTheme !== 'fireworks' && activeTheme !== 'welcome' && this.welcomeAudio) {
-      try {
-        this.welcomeAudio.pause();
-      } catch (_) {}
+    if (activeTheme !== 'fireworks' && activeTheme !== 'welcome') {
+      this.welcomeShouldPlayNow = false;
+      this.welcomeAutoplayBlocked = false;
+      if (this.welcomeAudio) {
+        try {
+          this.welcomeAudio.pause();
+        } catch (_) {}
+      }
       this.isWelcomePlaying = false;
+      this.notifyWelcomeState();
     }
 
     // Global registry check: pause any other registered audio elements in the window
@@ -331,12 +342,15 @@ export class AudioController {
       prevPlayer.isPlaying = false;
       this.notifyPlayer(prevSection);
     } else if (prevSection === 'fireworks' || prevSection === 'welcome') {
+      this.welcomeShouldPlayNow = false;
+      this.welcomeAutoplayBlocked = false;
       if (this.welcomeAudio) {
         try {
           this.welcomeAudio.pause();
         } catch (_) {}
-        this.isWelcomePlaying = false;
       }
+      this.isWelcomePlaying = false;
+      this.notifyWelcomeState();
     }
 
     // 2. Incoming section
@@ -577,6 +591,9 @@ export class AudioController {
   // Player Controls (Theme-Aware)
   // ---------------------------------------------------------------------------
   play(theme = 'main') {
+    if (this.pendingAutoplayTheme === theme) {
+      this.pendingAutoplayTheme = null;
+    }
     const player = this.players[theme];
     if (!player || !player.audio || player.songs.length === 0 || this.isDestroyed || player.isDestroyed) return;
 
@@ -636,6 +653,9 @@ export class AudioController {
   }
 
   pause(theme = 'main') {
+    if (this.pendingAutoplayTheme === theme) {
+      this.pendingAutoplayTheme = null;
+    }
     const player = this.players[theme];
     if (!player || !player.audio) return;
 
@@ -785,16 +805,42 @@ export class AudioController {
   // ---------------------------------------------------------------------------
   // Fireworks Welcome Song Lifecycle
   // ---------------------------------------------------------------------------
-  playWelcomeSong() {
-    if (this.welcomeFinishedForSession || this.isDestroyed) {
-      return Promise.resolve(false);
-    }
-    if (this.isWelcomePlaying && this.welcomeAudio && !this.welcomeAudio.paused) {
-      return Promise.resolve(true);
-    }
+  getWelcomeState() {
+    const isActuallyPlaying = Boolean(
+      this.welcomeAudio &&
+      !this.welcomeAudio.paused &&
+      !this.welcomeAudio.ended &&
+      !this.welcomeAudio.muted
+    );
+    this.isWelcomePlaying = isActuallyPlaying;
+    return {
+      isPlaying: isActuallyPlaying,
+      blocked: this.welcomeAutoplayBlocked,
+      finished: this.welcomeFinishedForSession,
+      isPending: this.isWelcomePlayPending,
+    };
+  }
 
-    this.enforceOwnership('fireworks');
+  subscribeWelcomeState(listener) {
+    this.welcomeListeners.add(listener);
+    listener(this.getWelcomeState());
+    return () => {
+      this.welcomeListeners.delete(listener);
+    };
+  }
 
+  notifyWelcomeState() {
+    const state = this.getWelcomeState();
+    this.welcomeListeners.forEach((listener) => {
+      try {
+        listener(state);
+      } catch (e) {
+        console.error(e);
+      }
+    });
+  }
+
+  ensureWelcomeAudio() {
     const audioSrc = withBase(BIRTHDAY_CONFIG?.fireworksAudio || '/audio/welcome.mp3');
 
     if (!this.welcomeAudio && typeof Audio !== 'undefined') {
@@ -808,69 +854,154 @@ export class AudioController {
       }
 
       this.welcomeAudio.addEventListener('play', () => {
-        this.isWelcomePlaying = true;
+        if (!this.welcomeAudio?.muted && this.welcomeShouldPlayNow && !this.welcomeFinishedForSession) {
+          this.isWelcomePlaying = true;
+          this.welcomeAutoplayBlocked = false;
+          this.notifyWelcomeState();
+        }
+      });
+      this.welcomeAudio.addEventListener('playing', () => {
+        if (!this.welcomeAudio?.muted && this.welcomeShouldPlayNow && !this.welcomeFinishedForSession) {
+          this.isWelcomePlaying = true;
+          this.welcomeAutoplayBlocked = false;
+          this.notifyWelcomeState();
+        }
       });
       this.welcomeAudio.addEventListener('pause', () => {
         this.isWelcomePlaying = false;
+        this.notifyWelcomeState();
       });
       this.welcomeAudio.addEventListener('ended', () => {
-        if (this.currentActiveSection === 'fireworks' && !this.welcomeFinishedForSession && this.welcomeAudio && !this.isDestroyed) {
+        if (
+          this.currentActiveSection === 'fireworks' &&
+          this.welcomeShouldPlayNow &&
+          !this.welcomeFinishedForSession &&
+          this.welcomeAudio &&
+          !this.isDestroyed
+        ) {
           this.welcomeAudio.currentTime = 0;
-          this.welcomeAudio.play().catch(() => {});
+          this.welcomeAudio.play().catch(() => {
+            this.isWelcomePlaying = false;
+            this.welcomeAutoplayBlocked = true;
+            this.notifyWelcomeState();
+          });
         } else {
           this.isWelcomePlaying = false;
+          this.notifyWelcomeState();
         }
       });
       this.welcomeAudio.addEventListener('error', (err) => {
         if (this.isDestroyed) return;
         console.warn('Welcome audio error:', err);
         this.isWelcomePlaying = false;
+        this.notifyWelcomeState();
       });
     }
 
-    if (!this.welcomeAudio) return Promise.resolve(false);
-
-    this.welcomeAudio.loop = true;
-
     if (
-      !this.welcomeAudio.src ||
-      (!this.welcomeAudio.src.endsWith(audioSrc) && this.welcomeAudio.src !== window.location.origin + audioSrc)
+      this.welcomeAudio &&
+      (!this.welcomeAudio.src ||
+        (!this.welcomeAudio.src.endsWith(audioSrc) &&
+          (typeof window === 'undefined' || this.welcomeAudio.src !== window.location.origin + audioSrc)))
     ) {
       this.welcomeAudio.src = audioSrc;
     }
 
-    const defaultVol = BIRTHDAY_CONFIG?.musicPlayer?.defaultTrackVolume ?? 0.60;
-    this.welcomeAudio.volume = defaultVol;
+    return this.welcomeAudio;
+  }
 
-    const playPromise = this.welcomeAudio.play();
+  playWelcomeSong() {
+    if (this.welcomeFinishedForSession || this.isDestroyed) {
+      return Promise.resolve(false);
+    }
+
+    this.welcomeShouldPlayNow = true;
+    this.enforceOwnership('fireworks');
+
+    const audio = this.ensureWelcomeAudio();
+    if (!audio) return Promise.resolve(false);
+
+    const defaultVol = BIRTHDAY_CONFIG?.musicPlayer?.defaultTrackVolume ?? 0.60;
+
+    if (!audio.paused && !audio.ended && !audio.muted) {
+      audio.loop = true;
+      audio.volume = defaultVol;
+      this.isWelcomePlaying = true;
+      this.welcomeAutoplayBlocked = false;
+      this.notifyWelcomeState();
+      return Promise.resolve(true);
+    }
+
+    if (this.isWelcomePlayPending && this.welcomePlayPromise) {
+      return this.welcomePlayPromise;
+    }
+
+    const token = ++this.welcomePlayToken;
+    audio.loop = true;
+    audio.muted = false;
+    audio.volume = defaultVol;
+    try {
+      audio.currentTime = 0;
+    } catch (_) {}
+
+    this.isWelcomePlayPending = true;
+    this.welcomeAutoplayBlocked = false;
+    this.notifyWelcomeState();
+
+    const playPromise = audio.play();
     if (playPromise !== undefined) {
-      return playPromise
+      this.welcomePlayPromise = playPromise
         .then(() => {
-          if (this.welcomeFinishedForSession || this.isDestroyed) {
-            try { this.welcomeAudio.pause(); } catch (_) {}
+          this.isWelcomePlayPending = false;
+          this.welcomePlayPromise = null;
+          if (
+            token !== this.welcomePlayToken ||
+            this.welcomeFinishedForSession ||
+            this.isDestroyed ||
+            !this.welcomeShouldPlayNow
+          ) {
+            try { audio.pause(); } catch (_) {}
             this.isWelcomePlaying = false;
+            this.notifyWelcomeState();
             return false;
           }
           this.isWelcomePlaying = true;
+          this.welcomeAutoplayBlocked = false;
+          this.welcomeAudioPrimed = true;
+          this.notifyWelcomeState();
           return true;
         })
         .catch((err) => {
+          this.isWelcomePlayPending = false;
+          this.welcomePlayPromise = null;
           this.isWelcomePlaying = false;
-          if (err.name === 'NotAllowedError') {
-            this.pendingWelcomeSong = true;
+          if (err?.name === 'AbortError' && (this.welcomeFinishedForSession || !this.welcomeShouldPlayNow)) {
+            this.notifyWelcomeState();
+            return false;
           }
+          this.welcomeAutoplayBlocked = true;
           console.warn('Welcome song autoplay blocked by browser policy:', err);
+          this.notifyWelcomeState();
           return false;
         });
+      return this.welcomePlayPromise;
     }
 
-    this.isWelcomePlaying = true;
-    return Promise.resolve(true);
+    this.isWelcomePlayPending = false;
+    this.isWelcomePlaying = !audio.paused && !audio.muted;
+    this.notifyWelcomeState();
+    return Promise.resolve(this.isWelcomePlaying);
   }
 
   stopWelcomeSongPermanently() {
     this.welcomeFinishedForSession = true;
+    this.welcomeShouldPlayNow = false;
     this.isWelcomePlaying = false;
+    this.isWelcomePlayPending = false;
+    this.welcomeAutoplayBlocked = false;
+    this.welcomeAudioPrimed = false;
+    this.welcomePlayToken++;
+    this.welcomePlayPromise = null;
 
     if (this.welcomeAudio) {
       try {
@@ -888,11 +1019,18 @@ export class AudioController {
       } catch (_) {}
       this.welcomeAudio = null;
     }
+    this.notifyWelcomeState();
   }
 
   resetWelcomeSongSession() {
     this.welcomeFinishedForSession = false;
+    this.welcomeShouldPlayNow = false;
     this.isWelcomePlaying = false;
+    this.isWelcomePlayPending = false;
+    this.welcomeAutoplayBlocked = false;
+    this.welcomeAudioPrimed = false;
+    this.welcomePlayToken++;
+    this.welcomePlayPromise = null;
     if (this.welcomeAudio) {
       try {
         this.welcomeAudio.pause();
@@ -907,6 +1045,7 @@ export class AudioController {
       } catch (_) {}
       this.welcomeAudio = null;
     }
+    this.notifyWelcomeState();
   }
 
   // ---------------------------------------------------------------------------
@@ -927,12 +1066,12 @@ export class AudioController {
     } catch (_) {}
   }
 
-  handleUserInteraction() {
+  handleUserInteraction(event) {
     this.unlockAudioContext();
 
-    if (this.pendingWelcomeSong && !this.welcomeFinishedForSession && this.currentActiveSection === 'fireworks') {
-      this.pendingWelcomeSong = false;
-      this.playWelcomeSong().catch(() => {});
+    const targetEl = event?.target;
+    if (targetEl && typeof targetEl.closest === 'function' && targetEl.closest('.music-ctrl-btn, .gmp-btn')) {
+      return;
     }
 
     if (this.pendingAutoplayTheme) {
@@ -948,8 +1087,8 @@ export class AudioController {
     if (typeof window === 'undefined' || this.hasSetupRetryListener) return;
     this.hasSetupRetryListener = true;
 
-    const onGesture = () => {
-      this.handleUserInteraction();
+    const onGesture = (event) => {
+      this.handleUserInteraction(event);
     };
 
     ['click', 'pointerdown', 'keydown', 'touchstart'].forEach((evt) => {
@@ -958,8 +1097,54 @@ export class AudioController {
   }
 
   primeWelcomeAudioInGesture() {
-    // Safely unlocks Web Audio context during user interaction without prematurely playing audio
+    // Unlocks Web Audio context AND silently blesses the single welcomeAudio element
+    // inside a legitimate user gesture without playing audible sound prematurely.
     this.unlockAudioContext();
+    if (
+      this.isDestroyed ||
+      this.welcomeFinishedForSession ||
+      this.welcomeShouldPlayNow ||
+      this.welcomeAudioPrimed ||
+      this.isWelcomePlaying ||
+      this.isWelcomePlayPending
+    ) {
+      return;
+    }
+
+    const audio = this.ensureWelcomeAudio();
+    if (!audio || typeof audio.play !== 'function') return;
+
+    const defaultVol = BIRTHDAY_CONFIG?.musicPlayer?.defaultTrackVolume ?? 0.60;
+    try {
+      audio.muted = true;
+      audio.volume = 0;
+      const p = audio.play();
+      if (p !== undefined) {
+        p.then(() => {
+          this.welcomeAudioPrimed = true;
+          if (this.welcomeShouldPlayNow && !this.welcomeFinishedForSession && !this.isDestroyed) {
+            audio.muted = false;
+            audio.volume = defaultVol;
+            this.isWelcomePlaying = true;
+            this.welcomeAutoplayBlocked = false;
+            this.notifyWelcomeState();
+            return;
+          }
+          try { audio.pause(); } catch (_) {}
+          try { audio.currentTime = 0; } catch (_) {}
+          audio.muted = false;
+          audio.volume = defaultVol;
+          this.isWelcomePlaying = false;
+          this.notifyWelcomeState();
+        }).catch(() => {
+          audio.muted = false;
+          audio.volume = defaultVol;
+        });
+      }
+    } catch (_) {
+      audio.muted = false;
+      audio.volume = defaultVol;
+    }
   }
 
   primeOnSecondHeartClick() {
@@ -1117,6 +1302,10 @@ export class AudioController {
       } catch (_) {}
       this.audioCtx = null;
     }
+    this.welcomeShouldPlayNow = false;
+    this.welcomeAutoplayBlocked = false;
+    this.isWelcomePlayPending = false;
+    this.welcomeListeners.clear();
   }
 
   // ---------------------------------------------------------------------------

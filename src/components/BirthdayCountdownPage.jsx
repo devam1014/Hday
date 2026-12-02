@@ -83,16 +83,18 @@ export default function BirthdayCountdownPage({
     }
 
     const intervalId = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (targetDate || BIRTHDAY_CONFIG?.openingCountdown) {
-          const updated = calculateTimeLeft(targetDate);
-          if (updated.isCompleted && !hasTriggeredComplete.current) {
-            hasTriggeredComplete.current = true;
-            clearInterval(intervalId);
-            onCountdownComplete?.();
-          }
-          return updated;
+      if (targetDate || BIRTHDAY_CONFIG?.openingCountdown) {
+        const updated = calculateTimeLeft(targetDate);
+        setTimeLeft(updated);
+        if (updated.isCompleted && !hasTriggeredComplete.current) {
+          hasTriggeredComplete.current = true;
+          clearInterval(intervalId);
+          onCountdownComplete?.();
         }
+        return;
+      }
+
+      setTimeLeft((prev) => {
 
         let { days, hours, minutes, seconds } = prev;
         seconds -= 1;
@@ -140,6 +142,7 @@ export default function BirthdayCountdownPage({
       setHasPasswordError(false);
       try {
         audioController.handleUserInteraction();
+        audioController.primeWelcomeAudioInGesture();
       } catch (_) {}
       onCountdownComplete?.();
     } else {
@@ -304,6 +307,7 @@ export default function BirthdayCountdownPage({
             onClick={(e) => {
               e.preventDefault();
               e.stopPropagation();
+              try { audioController.primeWelcomeAudioInGesture(); } catch (_) {}
               setShowHintModal(true);
             }}
             className="overlay-hint-button"
@@ -323,6 +327,7 @@ export default function BirthdayCountdownPage({
           onClick={(e) => {
             e.preventDefault();
             e.stopPropagation();
+            try { audioController.primeWelcomeAudioInGesture(); } catch (_) {}
             setShowMessageModal(true);
           }}
           className="overlay-message-button"

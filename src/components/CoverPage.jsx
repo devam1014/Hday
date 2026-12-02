@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { Volume2 } from 'lucide-react';
 import Countdown from './Countdown';
 import FireworksCanvas from './FireworksCanvas';
 import HeartButton from './HeartButton';
@@ -27,6 +28,12 @@ export default function CoverPage({
   const [crackersActive, setCrackersActive] = useState(() => celebrationSignal > 0);
   // Celebration stage: 'idle' | 'forming' | 'holding' | 'exiting'
   const [celebrationStage, setCelebrationStage] = useState('idle');
+  const [welcomeState, setWelcomeState] = useState(() => audioController.getWelcomeState());
+
+  useEffect(() => {
+    const unsubscribe = audioController.subscribeWelcomeState(setWelcomeState);
+    return () => unsubscribe();
+  }, []);
   const [imageBounds, setImageBounds] = useState({
     width: 0,
     height: 0,
@@ -53,7 +60,6 @@ export default function CoverPage({
   // When Timer 2 on the rooftop wall hits 00:00:00:00:
   // Launch colorful crackers/fireworks in open sky and start welcome song
   const handleTimer2WallComplete = useCallback(() => {
-    try { audioController.handleUserInteraction(); } catch (_) {}
     setCrackersActive(true);
     setCelebrationStage('idle');
     audioController.playWelcomeSong();
@@ -183,6 +189,20 @@ export default function CoverPage({
           celebrationStage={celebrationStage}
           onTap={handleHeartClick}
         />
+      )}
+
+      {/* Minimal intentional fallback ONLY when browser blocks audible autoplay */}
+      {crackersActive && welcomeState.blocked && !welcomeState.isPlaying && !welcomeState.finished && celebrationStage !== 'exiting' && (
+        <button
+          type="button"
+          onClick={() => audioController.playWelcomeSong()}
+          className="welcome-audio-fallback-btn"
+          aria-label="Play welcome birthday song"
+          title="Browser blocked autoplay — click to play music"
+        >
+          <Volume2 size={15} className="welcome-audio-fallback-icon" />
+          <span>Play Music</span>
+        </button>
       )}
 
       {/* Special Celebration: "HAPPY BIRTHDAY" fireworks celebration in open sky (Triggered by 1st Heart Click) */}

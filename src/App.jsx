@@ -10,6 +10,7 @@ import MobileInfoScreen from './components/MobileInfoScreen';
 import SeeThisView from './components/SeeThisView';
 import ErrorBoundary from './components/ErrorBoundary';
 import { BIRTHDAY_CONFIG, parseISTTarget } from './config';
+import { HAPPY_ASSETS } from './data/happyGalleryData';
 import { isMobileOrTabletDevice } from './utils/deviceDetector';
 import { audioController } from './utils/audioController';
 import { withBase } from './utils/paths';
@@ -322,6 +323,7 @@ export default function App() {
   const handleReplay = useCallback(() => {
     try { audioController.handleUserInteraction(); } catch (_) {}
     setCelebrationSignal(0);
+    audioController.resetWelcomeSongSession();
     setMainPageSectionIndex(0);
     setSadGalleryState({ view: 'cover', photoIndex: 0 });
     setHappyGalleryState({ view: 'cover', photoIndex: 0 });
@@ -358,7 +360,7 @@ export default function App() {
         };
       case 'main':
         return {
-          src: withBase(BIRTHDAY_CONFIG.images?.mainBirthdayBg || BIRTHDAY_CONFIG.images?.desktopBackground || '/background.png'),
+          src: withBase(BIRTHDAY_CONFIG.mainPage?.backgroundImage || BIRTHDAY_CONFIG.mainBirthday?.backgroundImage || BIRTHDAY_CONFIG.images?.mainBirthdayBg || BIRTHDAY_CONFIG.images?.desktopBackground || '/background.png'),
           alt: 'Sunset terrace background',
         };
       case 'sad-memories':
@@ -368,7 +370,7 @@ export default function App() {
         };
       case 'happy-gallery':
         return {
-          src: withBase(BIRTHDAY_CONFIG.happyGallery?.background || '/happy-gallery.png'),
+          src: withBase(BIRTHDAY_CONFIG.happyGallery?.background || HAPPY_ASSETS.background || '/happy-gallery.png'),
           alt: 'Happy gallery sunset background',
         };
       case 'qna':

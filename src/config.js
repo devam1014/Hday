@@ -1137,7 +1137,7 @@ and still i want you yrrr but hu fari atlo comfortable thai jais and touchy touc
 
 kai pn kav badhu bagdyu a pela apdo bond bav mast hato really mtlb bro its was best just think but it was...... 
 
-
+hve hu tne uthava ni kav aevo bond nathi rayo hve 😤😤
 nikli jaa msg call karti nai maar khais gado sambhdis kai special treatment nai made aaje su thayu bday che nai made
 
 and ha me kale k aaje jyare vanchu chu sache tane nai madvano nai aavu by
