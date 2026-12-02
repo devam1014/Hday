@@ -171,8 +171,8 @@ export const BIRTHDAY_CONFIG = {
   coverTargetDate: null,
 
   openingCountdown: {
-    targetDate: "2026-12-03", // e.g. "2026-11-20"
-    targetTime: "02:24:00", // in IST (UTC+05:30)
+    targetDate: "2026-12-04", // e.g. "2026-11-20"
+    targetTime: "00:20:00", // in IST (UTC+05:30)
   },
 
   // Fallback target date if referencing generic property
@@ -190,8 +190,8 @@ export const BIRTHDAY_CONFIG = {
   firecrackerTargetDate: null,
 
   secondCountdown: {
-    targetDate: "2026-12-03", // e.g. "2026-11-20"
-    targetTime: "02:23:00", // in IST (UTC+05:30)
+    targetDate: "2026-12-04", // e.g. "2026-11-20"
+    targetTime: "00:35:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================
@@ -1112,7 +1112,7 @@ AGAIN THANK YOU MINO(have jyare hakk thi "mio bol" kais tyare j kais huto and jy
 
 pela to images github pr upload karya a mane na maja aavi and bhenchod khbr tne me aakhu 1 month dhyan rakhyu k antigravity ne images and j me tara mate lakhyu na made hu images delete karu prompt aapu pachi pachi nakhu test karu fari delete prompt test pn aaje 29 a 1 vaar badhu bhuli gayo ne amj antigravity ne badhu aa me lakhyu and images madi gayi 😭😭😭😭😭😭😭 bv try karyu pn gaya raya bhul thai gayi sorry
 
-idk last daiict pachi j sorry keva banavi ti gamu tu k nai te kai kayu j natu but i hope aa time a game bhai 26 oct thi banavu yrr and 1-1 vastu jate banavi che 1 image ma 50 vaar changes karya hase ne banai hase and yk what me jevu vicahryu tu ne  anea this 20-30% j banyu yrr 1 to time ochho exam and chatgpt nu premium pati gayu atle bas aatlu j banai sakyo and try karyo che error na aave 
+idk last daiict pachi j sorry keva banavi ti gamu tu k nai te kai kayu j natu but i hope aa time a game bhai 26 oct thi banavu yrr and 1-1 vastu jate banavi che 1 image ma 50 vaar changes karya hase ne banai hase and yk what me jevu vicahryu tu ne  anea this 20-30% j banyu yrr ek to te tara jode thi pics na levaya and upar thi time ochho exam and chatgpt nu premium pati gayu atle bas aatlu j banai sakyo and try karyo che error na aave 
 
 gani complains che haju but bhuli gayo hais badhu na lakhay have atle nai lakhyu aato bas thodu j che ha ha tu sochis aa thodu?? but have su karu tara sathe bav badhi vaat karvi hoy che to su karu.....
 
