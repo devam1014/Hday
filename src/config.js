@@ -172,7 +172,7 @@ export const BIRTHDAY_CONFIG = {
 
   openingCountdown: {
     targetDate: "2026-12-04", // e.g. "2026-11-20"
-    targetTime: "00:20:00", // in IST (UTC+05:30)
+    targetTime: "19:50:00", // in IST (UTC+05:30)
   },
 
   // Fallback target date if referencing generic property
@@ -191,7 +191,7 @@ export const BIRTHDAY_CONFIG = {
 
   secondCountdown: {
     targetDate: "2026-12-04", // e.g. "2026-11-20"
-    targetTime: "00:35:00", // in IST (UTC+05:30)
+    targetTime: "20:00:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================
@@ -1133,8 +1133,6 @@ seriously want to say i am not hurt not angry nothing just feeling so bad so so 
 
 and i want to say 
 
-and still i want you yrrr but hu fari atlo comfortable thai jais and touchy touchy tane nai game and 
-
 kai pn kav badhu bagdyu a pela apdo bond bav mast hato really mtlb bro its was best just think but it was...... 
 
 hve hu tne uthava ni kav aevo bond nathi rayo hve 😤😤
@@ -1148,6 +1146,8 @@ and one and only last time aaj pachi nai sambhdava made kyare pn(tne su farak pa
 
 I LOVE YOU BACHHUU FOREVER AND AND EVER 😊😊😊
 
+haju bav badhu kevu che puchvu che but ab chhodo 
+but ha last thing i still see you as my nanu bachhu bav pyar aave mane tara pr bav j k have jatavis k batavis to nai saru lage but haa bav aave, i will have other ppl in life but no one will ever be you aevu man thay k dabai dav tane joooorrrr thi tara gall face hath pet sathe man bhari ne ramu but........
 vidoe ma che aevu kari ne batav to may be maaf kari dais may be ok but ik tu nai kare chhod to
 right side me dekhay che ne aww cute nai bolti tara lidhe aavu feeling aave mane you made me cry really i hate you 
 finally last fuck evrything fuck me i want you happy 🥰🥰🥰 byyeeeeeeeee....
