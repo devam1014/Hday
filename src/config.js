@@ -1142,6 +1142,9 @@ and ha me kale k aaje jyare vanchu chu sache tane nai madvano nai aavu by
 
 once again HAPPY BIRTHDAY MIIIOOOO I WILL ALWAYS PRAY FOR YOUR BEST AND YOUR HEALTHY AND WEALTHY LIFE AND YOU ALWAYS STAY HAPPY AND HAVE WHATEVRY YOU WANT AND MAY NOT MEET PERSON LIKE ME AGAIN...MOONIRA REALLY FUCKING SO HAPPY TO HAVE YOU IN LIFE I HAVE MADE BEST MEMORIES I WILL CHERISH THIS MEMORIES AND YOU FOR REST OF MY LIFE AND YESS YOU ARE MY FAMILY AND PART OF MY HEART AND IK I WILL NEVER HAVE ANY FRIEND LIKE YOU AND YOU ARE PART OF MY 7 MINUTES BACHUUU
 
+yk reel ma joyu tu soulmates are not always partner sometimes they are in best friend
+mane to maru madi gayu taru???
+
 and one and only last time aaj pachi nai sambhdava made kyare pn(tne su farak pade tne to m pn nai sambhdvu hoy)
 
 I LOVE YOU BACHHUU FOREVER AND AND EVER 😊😊😊
