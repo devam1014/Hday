@@ -171,7 +171,7 @@ export const BIRTHDAY_CONFIG = {
   coverTargetDate: null,
 
   openingCountdown: {
-    targetDate: "2026-12-04", // e.g. "2026-11-20"
+    targetDate: "2027-12-04", // e.g. "2026-11-20"
     targetTime: "19:50:00", // in IST (UTC+05:30)
   },
 
@@ -190,7 +190,7 @@ export const BIRTHDAY_CONFIG = {
   firecrackerTargetDate: null,
 
   secondCountdown: {
-    targetDate: "2026-12-04", // e.g. "2026-11-20"
+    targetDate: "2027-12-04", // e.g. "2026-11-20"
     targetTime: "20:00:00", // in IST (UTC+05:30)
   },
 
