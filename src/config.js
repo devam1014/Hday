@@ -653,6 +653,8 @@ but thing is that aama bav badhi aevi vastu a che j bav thi lakhi hati alg alg m
 
 banavanu me 26 oct no aa banavu chu so vachhe jagda thaya tu ignore karyo hoy 😒😒 to mood khrb hoy aevu badhu thayu hoy to aeva ma lakhyu che to  mind na karti nai kv kar j mind kar j karvu j joiye 
 
+i am scared to lose you i am scared that what will i do without you badhi vastu to tane puchu chu yrr tane kaya vagar vaat karya vagar divas puro nai lagto ik fari bf jevo sound karis but you are addiction part of daily life i am weak not so good not even bare minimun person but still never want to see a day without you really not a day 🥺🥺🥺🥺🥺🥺
+
 Always REMEMBER must do na karu to su karu but haa::
 jagdo thase vaat nai kariye future ma hu text call na karu game te thayu hoy apda vachhe but just a call just a,
 just one call HINATA and yk what will happened
@@ -1140,6 +1142,8 @@ nikli jaa msg call karti nai maar khais gado sambhdis kai special treatment nai 
 
 and ha me kale k aaje jyare vanchu chu sache tane nai madvano nai aavu by
 
+moonira you are very beautiful and pure soul to have you in life i blessing for any person its very very rare to find such good person so thank you and i am really very sorry fucking from heart sorry for everything thats what i am just i am but you deserve better on each and every point of life like partner success health wealth evrything and friendship too i am really sorry 
+
 once again HAPPY BIRTHDAY MIIIOOOO I WILL ALWAYS PRAY FOR YOUR BEST AND YOUR HEALTHY AND WEALTHY LIFE AND YOU ALWAYS STAY HAPPY AND HAVE WHATEVRY YOU WANT AND MAY NOT MEET PERSON LIKE ME AGAIN...MOONIRA REALLY FUCKING SO HAPPY TO HAVE YOU IN LIFE I HAVE MADE BEST MEMORIES I WILL CHERISH THIS MEMORIES AND YOU FOR REST OF MY LIFE AND YESS YOU ARE MY FAMILY AND PART OF MY HEART AND IK I WILL NEVER HAVE ANY FRIEND LIKE YOU AND YOU ARE PART OF MY 7 MINUTES BACHUUU
 
 yk reel ma joyu tu soulmates are not always partner sometimes they are in best friend
@@ -1150,10 +1154,13 @@ and one and only last time aaj pachi nai sambhdava made kyare pn(tne su farak pa
 I LOVE YOU BACHHUU FOREVER AND AND EVER 😊😊😊
 
 haju bav badhu kevu che puchvu che but ab chhodo 
-but ha last thing i still see you as my nanu bachhu bav pyar aave mane tara pr bav j k have jatavis k batavis to nai saru lage but haa bav aave, i will have other ppl in life but no one will ever be you aevu man thay k dabai dav tane joooorrrr thi tara gall face hath pet sathe man bhari ne ramu but........
+
+but ha last thing i still see you as my nanu bachhu bav pyar aave mane tara pr bav j k have jatavis k batavis to nai saru lage but haa bav aave, i will have other ppl in life but no one will ever be you aevu man thay k dabai dav tane joooorrrr thi tara gall face hath pet sathe ramu but........
+
 vidoe ma che aevu kari ne batav to may be maaf kari dais may be ok but ik tu nai kare chhod to
 right side me dekhay che ne aww cute nai bolti tara lidhe aavu feeling aave mane you made me cry really i hate you 
-finally last fuck evrything fuck me i want you happy 🥰🥰🥰 byyeeeeeeeee....
+finally last fuck evrything fuck me leave me forget me i want you happy 🥰🥰🥰 signing off byyeeeeeeeee....
+[secret = aa badhu lakhta i felt so happy bad sad i got emotional thodu radu aavu tu]
 `],
       closing: "",
       signature: ``,
