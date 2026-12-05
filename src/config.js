@@ -172,7 +172,7 @@ export const BIRTHDAY_CONFIG = {
 
   openingCountdown: {
     targetDate: "2026-12-05", // e.g. "2026-11-20"
-    targetTime: "15:00:00", // in IST (UTC+05:30)
+    targetTime: "18:00:00", // in IST (UTC+05:30)
   },
 
   // Fallback target date if referencing generic property
@@ -191,7 +191,7 @@ export const BIRTHDAY_CONFIG = {
 
   secondCountdown: {
     targetDate: "2026-12-05", // e.g. "2026-11-20"
-    targetTime: "15:15:00", // in IST (UTC+05:30)
+    targetTime: "18:02:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================
@@ -422,7 +422,7 @@ and haa best friend thi vadhare means not gf bf but kai smjavu nai tane but for 
 
 	  moonira i thought k tu mara chup thava nu samjis na k a vastu laine mara sathe aavu behave karis reason i dont feel like talking to you dont ask reason jate soch have hu nai kav kai pn this is last time anything i am saying yes tu kayu ne aaje k tu kai vaat nai karto to manas aavi ne kmnu share kare same vastu tara mate che
 and haa khali madya madya tyarnu behaviour na jovanu hoy chat call madta na hoiye ne tyare pn frndship hoy j che khotu tyare pn lage tara behaviour thi aakha diwali vacation ma 1 divas sarkhi vaat kari na atle mane aahi aavi ne tara sathe vaat nati karvi same mane share karvu tu diwali ma su su me su karyu tari vaato thi mane hurt thayu biju bav badhu but aakhu vacation te sarkhi vaat na kari to hu pn "comfortable" nato vaat kehva to chup rehto to ok and tu boli bija koina chup thava thi farak nai pade tara thi pade  tu important chu mane important jaray feel nai thatu ok sambhdi le and ha i still want to know everything about you even its about you and mhd
-i want to know eveything about you cause i care so please dont force me k bandh kari dav aevu behave nai kar and nai kevu to che ne taro jena sathe vaat kari saku to hu chup chu ne rehva de ja vaat karva che ne to kar aena sathe  one more thing bav khbr thai aaje moonira seriously k now "i have lowered my expectations...........i dont expect anything nothing means nothing sorry" chest ma pain thai rayu bhai anyways chhod now there is nothing left to discuss
+i want to know eveything about you cause i care so please dont force me k bandh kari dav aevu behave nai kar and nai kevu to che ne taro jena sathe vaat kari saku to hu chup chu ne rehva de ja vaat karva che ne to kar aena sathe  one more thing bav khbr thai aaje moonira seriously k now "i have lowered my expectations........
 `],
         closing: "",
         sender: "",
