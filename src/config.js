@@ -191,7 +191,7 @@ export const BIRTHDAY_CONFIG = {
 
   secondCountdown: {
     targetDate: "2026-12-05", // e.g. "2026-11-20"
-    targetTime: "18:06:00", // in IST (UTC+05:30)
+    targetTime: "18:15:00", // in IST (UTC+05:30)
   },
 
   // ============================================================================
